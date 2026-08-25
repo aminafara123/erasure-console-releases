@@ -1,567 +1,16 @@
 {
- "version": 1,
- "updatedAt": "2026-08-24",
- "count": 56,
+ "version": 2,
+ "updatedAt": "2026-08-25",
+ "count": 123,
  "brokers": [
   {
-   "id": "spokeo",
-   "name": "Spokeo",
+   "id": "192-com",
+   "name": "192.com",
    "category": "people-search",
-   "region": "US",
-   "website": "https://www.spokeo.com",
-   "optOutUrl": "https://www.spokeo.com/optout",
-   "privacyEmail": "privacy@spokeo.com",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.spokeo.com/{first}-{last}/{state}",
-   "notes": "Opt out one profile URL at a time; listings repopulate periodically as data refreshes.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "whitepages",
-   "name": "Whitepages",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.whitepages.com",
-   "optOutUrl": "https://www.whitepages.com/suppression-requests",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.whitepages.com/name/{first}-{last}/{state}",
-   "notes": "Verification is by automated phone call code, not email; each listing must be suppressed separately.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "beenverified",
-   "name": "BeenVerified",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.beenverified.com",
-   "optOutUrl": "https://www.beenverified.com/app/optout/search",
-   "privacyEmail": "privacy@beenverified.com",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "One opt-out generally propagates to sister Lifetime Value Co. sites (PeopleLooker, NeighborWho, Ownerly).",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "radaris",
-   "name": "Radaris",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://radaris.com",
-   "optOutUrl": "https://radaris.com/control-privacy",
-   "privacyEmail": "info@radaris.com",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://radaris.com/p/{first}/{last}/",
-   "notes": "2024 FTC order required a simpler opt-out (previously demanded ID/notarization). Operates numerous clone sites (Centeda, Vericora) that share data.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "intelius",
-   "name": "Intelius",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.intelius.com",
-   "optOutUrl": "https://suppression.peopleconnect.us/",
-   "privacyEmail": "privacy@peopleconnect.us",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Uses the PeopleConnect Suppression Center (requires date of birth); one suppression covers Intelius, TruthFinder, Instant Checkmate and US Search.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "truepeoplesearch",
-   "name": "TruePeopleSearch",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.truepeoplesearch.com",
-   "optOutUrl": "https://www.truepeoplesearch.com/removal",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.truepeoplesearch.com/results?name={first}%20{last}",
-   "notes": "One of the easiest removals (no account or email needed), but records frequently repopulate within months.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "mylife",
-   "name": "MyLife",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.mylife.com",
-   "optOutUrl": "https://www.mylife.com/privacyrequest",
-   "privacyEmail": "privacy@mylife.com",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Also accepts removal by phone (1-888-704-1900). Subject of a 2020 DOJ/FTC action; reputation-score profiles may reappear after removal.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "peoplefinders",
-   "name": "PeopleFinders",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.peoplefinders.com",
-   "optOutUrl": "https://www.peoplefinders.com/opt-out",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.peoplefinders.com/people/{first}-{last}",
-   "notes": "Same corporate family as PublicRecordsNow and PrivateEye; opt out on each site if listings persist.",
-   "registries": [
-    "CA",
-    "VT"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "us-search",
-   "name": "US Search",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.ussearch.com",
-   "optOutUrl": "https://suppression.peopleconnect.us/",
-   "privacyEmail": "privacy@peopleconnect.us",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Part of PeopleConnect; use the shared Suppression Center (requires date of birth).",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "nuwber",
-   "name": "Nuwber",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://nuwber.com",
-   "optOutUrl": "https://nuwber.com/removal/link",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://nuwber.com/search?name={first}%20{last}",
-   "notes": "Paste the exact profile URL into the removal form; confirmation link sent by email.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "fastpeoplesearch",
-   "name": "FastPeopleSearch",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.fastpeoplesearch.com",
-   "optOutUrl": "https://www.fastpeoplesearch.com/removal",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.fastpeoplesearch.com/name/{first}-{last}",
-   "notes": "Quick self-serve removal; related to other free people-search sites that must be opted out separately.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "instant-checkmate",
-   "name": "Instant Checkmate",
-   "category": "background-check",
-   "region": "US",
-   "website": "https://www.instantcheckmate.com",
-   "optOutUrl": "https://suppression.peopleconnect.us/",
-   "privacyEmail": "privacy@peopleconnect.us",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "PeopleConnect family; one Suppression Center request covers Intelius, TruthFinder and US Search too.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "truthfinder",
-   "name": "TruthFinder",
-   "category": "background-check",
-   "region": "US",
-   "website": "https://www.truthfinder.com",
-   "optOutUrl": "https://suppression.peopleconnect.us/",
-   "privacyEmail": "privacy@peopleconnect.us",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "PeopleConnect family; suppression requires date of birth and hides the background report within about 48 hours.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "checkpeople",
-   "name": "CheckPeople",
-   "category": "background-check",
-   "region": "US",
-   "website": "https://www.checkpeople.com",
-   "optOutUrl": "https://www.checkpeople.com/opt-out",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Removal typically processed within a few days; recheck after data refreshes.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "peekyou",
-   "name": "PeekYou",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.peekyou.com",
-   "optOutUrl": "https://www.peekyou.com/about/contact/optout",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.peekyou.com/{first}_{last}",
-   "notes": "Aggregates social-media profiles; removal requires the numeric profile ID from your listing URL and can take several weeks.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "thatsthem",
-   "name": "ThatsThem",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://thatsthem.com",
-   "optOutUrl": "https://thatsthem.com/optout",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://thatsthem.com/name/{first}-{last}",
-   "notes": "Free site; opt-out form matches on name and address details rather than a profile URL.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "usphonebook",
-   "name": "USPhoneBook",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.usphonebook.com",
-   "optOutUrl": "https://www.usphonebook.com/opt-out",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.usphonebook.com/{first}-{last}",
-   "notes": "Phone-number-centric listings; remove each associated record.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "clustrmaps",
-   "name": "ClustrMaps",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://clustrmaps.com",
-   "optOutUrl": "https://clustrmaps.com/bl/opt-out",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Address-centric listings tied to public records; confirmation link sent by email.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "searchpeoplefree",
-   "name": "SearchPeopleFree",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.searchpeoplefree.com",
-   "optOutUrl": "https://www.searchpeoplefree.com/opt-out",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.searchpeoplefree.com/find/{first}-{last}",
-   "notes": "Related to other free people-search clones; opt out on each site separately.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "spy-dialer",
-   "name": "Spy Dialer",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.spydialer.com",
-   "optOutUrl": "https://www.spydialer.com/optout.aspx",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Reverse phone lookup; remove by phone number, name and address separately.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "advanced-background-checks",
-   "name": "AdvancedBackgroundChecks",
-   "category": "background-check",
-   "region": "US",
-   "website": "https://www.advancedbackgroundchecks.com",
-   "optOutUrl": "https://www.advancedbackgroundchecks.com/removal",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Free clone-style site; removal is quick but data repopulates from shared sources.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "cyber-background-checks",
-   "name": "CyberBackgroundChecks",
-   "category": "background-check",
-   "region": "US",
-   "website": "https://www.cyberbackgroundchecks.com",
-   "optOutUrl": "https://www.cyberbackgroundchecks.com/removal",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "https://www.cyberbackgroundchecks.com/people/{first}-{last}",
-   "notes": "Shares data with other free people-search clones.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "smart-background-checks",
-   "name": "SmartBackgroundChecks",
-   "category": "background-check",
-   "region": "US",
-   "website": "https://www.smartbackgroundchecks.com",
-   "optOutUrl": "https://www.smartbackgroundchecks.com/optout",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Clone-family site; re-check after each data refresh.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "familytreenow",
-   "name": "FamilyTreeNow",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.familytreenow.com",
-   "optOutUrl": "https://www.familytreenow.com/optout",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Genealogy-styled people search; locate your record via the opt-out flow, then remove. Known for listing relatives prominently.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "peoplelooker",
-   "name": "PeopleLooker",
-   "category": "people-search",
-   "region": "US",
-   "website": "https://www.peoplelooker.com",
-   "optOutUrl": "https://www.peoplelooker.com/app/optout/search",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": true,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "BeenVerified sister site; one opt-out generally covers the Lifetime Value Co. family.",
-   "registries": [
-    "CA",
-    "VT"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "pipl",
-   "name": "Pipl",
-   "category": "risk-mitigation",
-   "region": "global",
-   "website": "https://pipl.com",
-   "optOutUrl": "https://pipl.com/personal-information-removal-request",
-   "privacyEmail": "privacy@pipl.com",
+   "region": "UK",
+   "website": "https://www.192.com",
+   "optOutUrl": "https://www.192.com/c01/new-request/",
+   "privacyEmail": "feedback@192.com",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -569,129 +18,29 @@
     "idRequired": false,
     "notarization": false
    },
-   "searchUrlTemplate": "",
-   "notes": "No longer offers public consumer search; sells identity data B2B for fraud/trust use cases.",
-   "registries": [
-    "CA",
-    "VT"
-   ],
+   "searchUrlTemplate": "https://www.192.com/atoz/people/{last}/{first}/",
+   "notes": "Removal via the C01 form (online removes within ~48h; postal/email within 28 days). Data comes from the UK open register — also opt out of the open register with your local council.",
+   "registries": [],
    "source": "seed"
   },
   {
-   "id": "rocketreach",
-   "name": "RocketReach",
-   "category": "marketing",
-   "region": "global",
-   "website": "https://rocketreach.co",
-   "optOutUrl": "https://rocketreach.co/optout",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": false,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "B2B contact broker; verification is sent to an email address associated with your profile.",
-   "registries": [
-    "CA",
-    "VT"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "apollo-io",
-   "name": "Apollo.io",
-   "category": "marketing",
-   "region": "global",
-   "website": "https://www.apollo.io",
-   "optOutUrl": "https://www.apollo.io/privacy-policy/remove",
-   "privacyEmail": "privacy@apollo.io",
-   "method": "form",
-   "friction": {
-    "captcha": false,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "B2B sales-intelligence database of work emails and phone numbers.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "lusha",
-   "name": "Lusha",
-   "category": "marketing",
-   "region": "global",
-   "website": "https://www.lusha.com",
+   "id": "411-ca",
+   "name": "411.ca",
+   "category": "people-search",
+   "region": "CA",
+   "website": "https://411.ca",
    "optOutUrl": "",
-   "privacyEmail": "privacy@lusha.com",
+   "privacyEmail": "",
    "method": "email",
    "friction": {
     "captcha": false,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "B2B contact broker; removal via the opt-out form linked from its privacy policy or by emailing the privacy team.",
-   "registries": [
-    "CA"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "zoominfo",
-   "name": "ZoomInfo",
-   "category": "marketing",
-   "region": "global",
-   "website": "https://www.zoominfo.com",
-   "optOutUrl": "https://www.zoominfo.com/privacy-center/update/remove",
-   "privacyEmail": "privacy@zoominfo.com",
-   "method": "form",
-   "friction": {
-    "captcha": false,
-    "emailVerification": true,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Verification code is emailed to the (usually work) address on your profile; if you cannot access it, email the privacy team instead.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "lexisnexis-risk",
-   "name": "LexisNexis Risk Solutions",
-   "category": "risk-mitigation",
-   "region": "US",
-   "website": "https://risk.lexisnexis.com",
-   "optOutUrl": "https://consumer.risk.lexisnexis.com/opt",
-   "privacyEmail": "",
-   "method": "portal",
-   "friction": {
-    "captcha": false,
     "emailVerification": false,
-    "idRequired": true,
+    "idRequired": false,
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "Suppression generally limited to at-risk individuals, identity-theft victims, and public officials; supporting documentation required. FCRA products handled separately.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
+   "notes": "Canadian directory site; request delisting via its customer support/contact form under PIPEDA.",
+   "registries": [],
    "source": "seed"
   },
   {
@@ -720,6 +69,726 @@
    "source": "seed"
   },
   {
+   "id": "acxiom-uk",
+   "name": "Acxiom UK",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.acxiom.co.uk",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK arm of Acxiom; submit a UK GDPR objection/erasure request via the contact details in its UK privacy policy. The US opt-out does not cover UK data.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "adstra",
+   "name": "Adstra (formerly American List Counsel)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.adstradata.com",
+   "optOutUrl": "https://www.adstradata.com/privacy-policy/",
+   "privacyEmail": "privacy.officer@adstradata.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "OneTrust webforms for opt-out, deletion, know, rectify. Authorized-agent needs POA.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "advanced-background-checks",
+   "name": "AdvancedBackgroundChecks",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.advancedbackgroundchecks.com",
+   "optOutUrl": "https://www.advancedbackgroundchecks.com/removal",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Free clone-style site; removal is quick but data repopulates from shared sources.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "alliant",
+   "name": "Alliant (Cooperative Data Solutions)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://alliantinsight.com",
+   "optOutUrl": "https://alliantinsight.com/data-services-and-website-privacy-policy/",
+   "privacyEmail": "Compliance@AlliantData.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Web forms to opt-out of sale/sharing and delete. Phone (833) 926-0701.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "anywho",
+   "name": "AnyWho",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.anywho.com",
+   "optOutUrl": "https://www.anywho.com/optout",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Intelius/PeopleConnect brand. Submit opt-out, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "apollo-io",
+   "name": "Apollo.io",
+   "category": "marketing",
+   "region": "global",
+   "website": "https://www.apollo.io",
+   "optOutUrl": "https://www.apollo.io/privacy-policy/remove",
+   "privacyEmail": "privacy@apollo.io",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "B2B sales-intelligence database of work emails and phone numbers.",
+   "registries": [
+    "CA"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "aristotle",
+   "name": "Aristotle International",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.aristotle.com",
+   "optOutUrl": "https://www.aristotle.com/privacy/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Political/voter and consumer data. Webforms for do-not-sell, delete, access. Phone 888-217-9600. Official voter-file data often exempt.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "atdata-towerdata",
+   "name": "AtData (formerly TowerData)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.atdata.com",
+   "optOutUrl": "https://www.atdata.com/ccpa-form",
+   "privacyEmail": "privacy@atdata.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "CCPA form (OneTrust) for access/delete/opt-out. Alt opt-out at instantdata.atdata.com/optout needs a CAPTCHA. Phone 833-293-0973.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "axesor",
+   "name": "Axesor (Experian)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.axesor.es",
+   "optOutUrl": "https://www.axesor.es/politica-seguridad-privacidad.aspx",
+   "privacyEmail": "dpospain@experian.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Spain. DNI photocopy mandatory.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "az-direct",
+   "name": "AZ Direct (Bertelsmann)",
+   "category": "marketing",
+   "region": "EU",
+   "website": "https://www.az-direct.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "German list broker and address publisher; send a GDPR Art. 21 objection to its data protection officer via the Datenschutz contact in its privacy notice.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "azira-near",
+   "name": "Azira (formerly Near Intelligence)",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://azira.com",
+   "optOutUrl": "https://azira.com/privacy-policy",
+   "privacyEmail": "privacy@azira.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Do Not Sell button / Data Rights Request Form (no account), honors GPC. Responds ~2 days.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "bedrijfsdata-nl",
+   "name": "Bedrijfsdata.nl",
+   "category": "marketing",
+   "region": "EU",
+   "website": "https://www.bedrijfsdata.nl",
+   "optOutUrl": "https://www.bedrijfsdata.nl/privacybeleid/",
+   "privacyEmail": "klantenservice@bedrijfsdata.nl",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Netherlands marketing. Shielded ID (MRZ/BSN redacted).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "beenverified",
+   "name": "BeenVerified",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.beenverified.com",
+   "optOutUrl": "https://www.beenverified.com/app/optout/search/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Live (bot-protected). /app/optout/search 301-redirects to /svc/optout/search/ - both work.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "big-infomonitor",
+   "name": "BIG InfoMonitor",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.big.pl",
+   "optOutUrl": "https://www.big.pl/rodo",
+   "privacyEmail": "iod@big.pl",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Poland (RODO/UODO). Art.15/17. Economic-info data under Act of 9 Apr 2010; creditor requests removal after settlement.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "bik-pl",
+   "name": "BIK (Biuro Informacji Kredytowej)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.bik.pl",
+   "optOutUrl": "https://www.bik.pl/rodo",
+   "privacyEmail": "iod@bik.pl",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Poland. Needs name+address+PESEL+ID. Prawo bankowe art.105a: negative data up to 5y; Art.17 may be refused.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "bvdim-fr",
+   "name": "Bureau van Dijk Information Management",
+   "category": "other",
+   "region": "EU",
+   "website": "https://www.bvdim.com",
+   "optOutUrl": "https://www.bvdim.com/en/privacy-policy/",
+   "privacyEmail": "contact@bvdim.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France distributor of business info (not the Belgian Moody's entity).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "caci",
+   "name": "CACI Ltd",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.caci.co.uk",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Runs the Acorn and Ocean UK consumer databases; submit a UK GDPR Article 21 objection to its data protection team via the privacy policy contacts.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "canada411",
+   "name": "Canada411",
+   "category": "people-search",
+   "region": "CA",
+   "website": "https://www.canada411.ca",
+   "optOutUrl": "https://www.canada411.ca/help.html",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Request removal through your telephone provider, or send a copy of your phone bill by email/fax; web-only removal takes about 2 business days.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "checkpeople",
+   "name": "CheckPeople",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.checkpeople.com",
+   "optOutUrl": "https://www.checkpeople.com/opt-out",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Removal typically processed within a few days; recheck after data refreshes.",
+   "registries": [
+    "CA"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "checkthem",
+   "name": "CheckThem",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.checkthem.com",
+   "optOutUrl": "https://www.checkthem.com/opt-out/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Find listing, submit opt-out form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "claritas",
+   "name": "Claritas",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://claritas.com",
+   "optOutUrl": "https://claritas.com/privacy-legal/",
+   "privacyEmail": "privacyinfo@claritas.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Privacy portal form plus phone 1-888-994-9312. Strict identity verification (government ID + utility bill may be required).",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "clubset",
+   "name": "Clubset",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://clubset.com",
+   "optOutUrl": "https://clubset.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Radaris-network site. Submit opt-out form with your profile URL, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "clustrmaps",
+   "name": "ClustrMaps",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://clustrmaps.com",
+   "optOutUrl": "https://clustrmaps.com/bl/opt-out",
+   "privacyEmail": "support@clustrmaps.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Path unchanged (confirmed via 2026 removal guides). Submit name/email/address + profile URL, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "cocofinder",
+   "name": "CocoFinder",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://cocofinder.com",
+   "optOutUrl": "https://cocofinder.com/remove-my-info",
+   "privacyEmail": "support@cocofinder.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Opt-out via linked Google Form or email support@cocofinder.com with name, email, profile URL.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "company-info-nl",
+   "name": "Company.info (FD Mediagroep)",
+   "category": "risk-mitigation",
+   "region": "EU",
+   "website": "https://companyinfo.nl",
+   "optOutUrl": "https://companyinfo.nl/veelgestelde-vragen/hoe-kan-ik-mijn-persoonsgegevens-rectificeren-of-verwijderen/",
+   "privacyEmail": "service@company.info",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Netherlands directors/UBO data.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "corelogic",
+   "name": "CoreLogic (Cotality)",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://www.corelogic.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "drop",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Property, mortgage and tenant-screening data; rebranded as Cotality in 2025. No simple self-serve removal — use its privacy-center CCPA request or California DROP; tenant-screening reports are FCRA-regulated.",
+   "registries": [
+    "CA"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "cornerstone-group",
+   "name": "Cornerstone Group of Companies",
+   "category": "marketing",
+   "region": "CA",
+   "website": "https://www.cstonecanada.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Canadian list broker and direct-marketing data firm; request suppression from its privacy officer under PIPEDA. The CMA Do Not Mail service also reduces list-based mail.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "creditsafe-se",
+   "name": "Creditsafe i Sverige",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.creditsafe.com/se/",
+   "optOutUrl": "https://www.creditsafe.com/se/sv/product/privacy-policy.html",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Sweden. Art.17 unless statutory retention applies.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "cuebiq",
+   "name": "Cuebiq",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://cuebiq.com",
+   "optOutUrl": "https://cuebiq.com/privacy-request/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Privacy request form; requires email + Mobile Advertising ID to validate.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "cyber-background-checks",
+   "name": "CyberBackgroundChecks",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.cyberbackgroundchecks.com",
+   "optOutUrl": "https://www.cyberbackgroundchecks.com/removal",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.cyberbackgroundchecks.com/people/{first}-{last}",
+   "notes": "Shares data with other free people-search clones.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "data-axle",
+   "name": "Data Axle (formerly Infogroup)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.data-axle.com",
+   "optOutUrl": "https://www.data-axle.com/privacy-rights-request/",
+   "privacyEmail": "privacy@data-axle.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Online privacy rights request form supports opt-out of sale/share, access, deletion, correction. Verifies identity by contacting you.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "deutsche-post-direkt",
+   "name": "Deutsche Post Direkt",
+   "category": "marketing",
+   "region": "EU",
+   "website": "https://www.deutschepost.de",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "postal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "German address broker (Postadress/Addressfactory); object under GDPR Art. 21 in writing. Registering with the German Robinsonliste reduces direct mail generally.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "dnb-europe-bisnode",
+   "name": "Dun & Bradstreet Europe (Bisnode)",
+   "category": "marketing",
+   "region": "EU",
+   "website": "https://www.dnb.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Bisnode (Nordic/DACH consumer and credit-marketing data) was acquired by Dun & Bradstreet in 2021; GDPR requests go to the local D&B privacy contact for your country.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "dnb-sweden",
+   "name": "Dun & Bradstreet Sweden (ex-Bisnode)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.dnb.com/sv-se/",
+   "optOutUrl": "https://www.dnb.com/sv-se/kontakt-och-hjalp/faq-for-privatperson.html",
+   "privacyEmail": "private.se@dnb.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Sweden. Parts legally retained under Kreditupplysningslagen. DPO dpo.se@dnb.com.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "edr-credit",
+   "name": "EDR Credit Services",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.edrcreditservices.nl",
+   "optOutUrl": "https://www.edrcreditservices.nl/privacy-statement/",
+   "privacyEmail": "fg@edrcs.nl",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Netherlands credit/risk.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "epsilon",
    "name": "Epsilon Data Management",
    "category": "marketing",
@@ -736,51 +805,6 @@
    },
    "searchUrlTemplate": "",
    "notes": "Publicis-owned marketing data giant; DSR portal covers opt-out of sale/sharing, targeted advertising and profiling. Phone option: 866-267-3861.",
-   "registries": [
-    "CA",
-    "VT",
-    "TX",
-    "OR"
-   ],
-   "source": "seed"
-  },
-  {
-   "id": "oracle-advertising",
-   "name": "Oracle Advertising (Datalogix/BlueKai)",
-   "category": "ad-tech",
-   "region": "global",
-   "website": "https://www.oracle.com",
-   "optOutUrl": "",
-   "privacyEmail": "privacy_ww@oracle.com",
-   "method": "email",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Oracle shut down its advertising/consumer-data business in 2024 and decommissioned Datalogix/BlueKai/AddThis data; legacy privacy requests go through Oracle's general privacy channels.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "experian-marketing",
-   "name": "Experian Marketing Services",
-   "category": "marketing",
-   "region": "US",
-   "website": "https://www.experian.com",
-   "optOutUrl": "https://www.experian.com/privacy/opting_out",
-   "privacyEmail": "optout@experian.com",
-   "method": "form",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Marketing-data opt-out is separate from the FCRA credit file; prescreened credit offers are opted out via optoutprescreen.com. Mail: PO Box 703, Allen, TX 75013.",
    "registries": [
     "CA",
     "VT",
@@ -813,27 +837,453 @@
    "source": "seed"
   },
   {
-   "id": "transunion",
-   "name": "TransUnion",
+   "id": "equifax-canada",
+   "name": "Equifax Canada",
    "category": "credit",
-   "region": "US",
-   "website": "https://www.transunion.com",
-   "optOutUrl": "https://www.transunion.com/consumer-privacy",
+   "region": "CA",
+   "website": "https://www.consumer.equifax.ca",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "postal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "PIPEDA access/correction rights; opt out of marketing/prescreen uses by phone or mail. Credit-file data itself is not deletable.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "equifax-iberica",
+   "name": "Equifax Iberica (ASNEF)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.equifax.es",
+   "optOutUrl": "https://www2.equifax.es/consumidores",
+   "privacyEmail": "sac@equifax.es",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Spain ASNEF/BADEXCUG. ID copy. Default data up to 5y from each unpaid maturity; pay/dispute then request supresion.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "experian-es",
+   "name": "Experian Bureau de Credito ES",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.experian.es",
+   "optOutUrl": "https://www.experian.es/legal/salir-fichero",
    "privacyEmail": "",
    "method": "portal",
    "friction": {
     "captcha": false,
     "emailVerification": true,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Spain. Portal registration + identify. 5y credit retention.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "experian-marketing",
+   "name": "Experian Marketing Services",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.experian.com",
+   "optOutUrl": "https://www.experian.com/privacy/opting_out",
+   "privacyEmail": "optout@experian.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
     "idRequired": false,
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "Non-FCRA products (e.g. TLOxp) have a separate at-risk suppression process; prescreen offers via optoutprescreen.com.",
+   "notes": "Marketing-data opt-out is separate from the FCRA credit file; prescreened credit offers are opted out via optoutprescreen.com. Mail: PO Box 703, Allen, TX 75013.",
    "registries": [
     "CA",
-    "VT"
+    "VT",
+    "TX",
+    "OR"
    ],
    "source": "seed"
+  },
+  {
+   "id": "experian-uk",
+   "name": "Experian UK (Marketing Services)",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.experian.co.uk",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK GDPR objection covers the ConsumerView marketing database; the credit bureau file is regulated separately. Contact via the Consumer Information Portal in its UK privacy notice.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "familytreenow",
+   "name": "FamilyTreeNow",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.familytreenow.com",
+   "optOutUrl": "https://www.familytreenow.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Genealogy-styled people search; locate your record via the opt-out flow, then remove. Known for listing relatives prominently.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "fastpeoplesearch",
+   "name": "FastPeopleSearch",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.fastpeoplesearch.com",
+   "optOutUrl": "https://www.fastpeoplesearch.com/removal",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.fastpeoplesearch.com/name/{first}-{last}",
+   "notes": "Live (bot-protected), unchanged. Enter listing URL, confirm via emailed link.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "findpeoplesearch",
+   "name": "FindPeopleSearch",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.findpeoplesearch.com",
+   "optOutUrl": "https://www.findpeoplesearch.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Find listing, submit opt-out form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "focum",
+   "name": "Focum",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.focum.nl",
+   "optOutUrl": "https://www.focum.nl/consumenten/inzageverzoeken/",
+   "privacyEmail": "inzage@focum.nl",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Netherlands (AP/UAVG). iDIN or redacted ID (KopieID). Data kept/anonymised ~8y after last payment; full erasure often refused.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "foursquare",
+   "name": "Foursquare (formerly Factual)",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://foursquare.com",
+   "optOutUrl": "https://app.foursquare.com/data-requests",
+   "privacyEmail": "privacy@foursquare.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Opt-out form requires Mobile Advertising Identifier. Broader DSARs via service-desk portal.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "freepeopledirectory",
+   "name": "FreePeopleDirectory",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.freepeopledirectory.com",
+   "optOutUrl": "https://www.freepeopledirectory.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Find listing, submit opt-out form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "gbg",
+   "name": "GBG (GB Group)",
+   "category": "risk-mitigation",
+   "region": "UK",
+   "website": "https://www.gbgplc.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Identity-verification and location-intelligence data aggregator; UK GDPR rights requests via its privacy team.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "golookup",
+   "name": "GoLookUp",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://golookup.com",
+   "optOutUrl": "https://golookup.com/support/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit support/optout form, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "graydon-be",
+   "name": "GraydonCreditsafe Belgium",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.creditsafe.com/be/nl",
+   "optOutUrl": "https://www.creditsafe.com/be/nl/meer/over-ons/gdpr.html",
+   "privacyEmail": "dpo@graydon.nl",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Belgium (APD-GBA). Art.17 not absolute for credit data (legitimate interest); absolute for prospect list.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "hitta-se",
+   "name": "Hitta.se (Hittapunktse)",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.hitta.se",
+   "optOutUrl": "https://www.hitta.se/din-integritet",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Sweden people-search. BankID. Utgivningsbevis: covered by press-freedom law, GDPR-erasure-exempt - 'hides' by agreement, not deletes.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "i360",
+   "name": "i360",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.i-360.com",
+   "optOutUrl": "https://www.i-360.com/ccpa/",
+   "privacyEmail": "privacy@i-360.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Political/consumer data broker. CCPA request portal, Do Not Sell link, honors GPC. Line 1-844-611-2737.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "iberinform",
+   "name": "Iberinform (Atradius)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.iberinform.es",
+   "optOutUrl": "https://www.iberinform.es/aviso-legal",
+   "privacyEmail": "dpo@atradius.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Spain. acceso/rectificacion/limitacion/supresion/portabilidad/oposicion.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "idstrong",
+   "name": "IDStrong",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.idstrong.com",
+   "optOutUrl": "https://www.idstrong.com/opt-out/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit info, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "infobel",
+   "name": "Infobel",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.infobel.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Belgian aggregator of phone-directory listings worldwide; use the per-listing removal link on your result page or a GDPR request to the Brussels office.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "informa-db-es",
+   "name": "Informa D&B (eInforma)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.informa.es",
+   "optOutUrl": "https://www.informa.es/politica-privacidad",
+   "privacyEmail": "dpo@informa.es",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Spain (RGPD/AEPD). Art.15 acceso + Art.17 supresion.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "information-com",
+   "name": "Information.com",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://information.com",
+   "optOutUrl": "https://information.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit opt-out form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "infotracer",
+   "name": "InfoTracer",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.infotracer.com",
+   "optOutUrl": "https://www.infotracer.com/optout/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit opt-out form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
   },
   {
    "id": "innovis",
@@ -856,14 +1306,54 @@
    "source": "seed"
   },
   {
-   "id": "corelogic",
-   "name": "CoreLogic (Cotality)",
-   "category": "risk-mitigation",
+   "id": "instant-checkmate",
+   "name": "Instant Checkmate",
+   "category": "background-check",
    "region": "US",
-   "website": "https://www.corelogic.com",
-   "optOutUrl": "",
+   "website": "https://www.instantcheckmate.com",
+   "optOutUrl": "https://www.instantcheckmate.com/opt-out/",
    "privacyEmail": "",
-   "method": "drop",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Verified live; PeopleConnect - routes to suppression.peopleconnect.us.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "intelius",
+   "name": "Intelius",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.intelius.com",
+   "optOutUrl": "https://suppression.peopleconnect.us/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "CHANGED: intelius.com/opt-out redirects to the shared PeopleConnect suppression portal.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "kochava",
+   "name": "Kochava",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.kochava.com",
+   "optOutUrl": "https://www.kochava.com/opt-out-do-not-sell-request-process/",
+   "privacyEmail": "privacy@kochava.com",
+   "method": "form",
    "friction": {
     "captcha": false,
     "emailVerification": false,
@@ -871,19 +1361,59 @@
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "Property, mortgage and tenant-screening data; rebranded as Cotality in 2025. No simple self-serve removal — use its privacy-center CCPA request or California DROP; tenant-screening reports are FCRA-regulated.",
+   "notes": "Device-specific opt-out: submit each Mobile Advertising ID individually; certify device owner.",
    "registries": [
     "CA"
    ],
-   "source": "seed"
+   "source": "research-2026"
   },
   {
-   "id": "thomson-reuters-clear",
-   "name": "Thomson Reuters (CLEAR)",
+   "id": "kompass-france",
+   "name": "Kompass France",
+   "category": "marketing",
+   "region": "EU",
+   "website": "https://fr.kompass.com",
+   "optOutUrl": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+   "privacyEmail": "dpo@kompass.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France B2B marketing. ID copy.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "krd-big",
+   "name": "KRD BIG (Krajowy Rejestr Dlugow)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://krd.pl",
+   "optOutUrl": "https://konsument.krd.pl/obowiazek-informacyjny",
+   "privacyEmail": "iod@krd.pl",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Poland (RODO). Art.15/17/restriction/objection. Act-of-2010 retention.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "lexisnexis-risk",
+   "name": "LexisNexis Risk Solutions",
    "category": "risk-mitigation",
    "region": "US",
-   "website": "https://www.thomsonreuters.com",
-   "optOutUrl": "",
+   "website": "https://risk.lexisnexis.com",
+   "optOutUrl": "https://consumer.risk.lexisnexis.com/opt",
    "privacyEmail": "",
    "method": "portal",
    "friction": {
@@ -893,10 +1423,12 @@
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "CLEAR public-records opt-out is generally limited to at-risk individuals (law enforcement, abuse victims, ID-theft victims) with supporting documentation, via the Thomson Reuters privacy portal.",
+   "notes": "Suppression generally limited to at-risk individuals, identity-theft victims, and public officials; supporting documentation required. FCRA products handled separately.",
    "registries": [
     "CA",
-    "VT"
+    "VT",
+    "TX",
+    "OR"
    ],
    "source": "seed"
   },
@@ -926,13 +1458,242 @@
    "source": "seed"
   },
   {
-   "id": "192-com",
-   "name": "192.com",
+   "id": "lusha",
+   "name": "Lusha",
+   "category": "marketing",
+   "region": "global",
+   "website": "https://www.lusha.com",
+   "optOutUrl": "",
+   "privacyEmail": "privacy@lusha.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "B2B contact broker; removal via the opt-out form linked from its privacy policy or by emailing the privacy team.",
+   "registries": [
+    "CA"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "merkle",
+   "name": "Merkle (Merkury)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.merkle.com",
+   "optOutUrl": "https://www.merkle.com/getting-know-your-privacy-rights/control-your-data",
+   "privacyEmail": "dpous@merkleinc.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Control Your Data portal links to online rights forms (opt-out of sale/share, delete, access). Also phone +1-833-457-0192.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "mylife",
+   "name": "MyLife",
    "category": "people-search",
-   "region": "UK",
-   "website": "https://www.192.com",
-   "optOutUrl": "https://www.192.com/c01/new-request/",
-   "privacyEmail": "feedback@192.com",
+   "region": "US",
+   "website": "https://www.mylife.com",
+   "optOutUrl": "https://www.mylife.com/privacyrequest",
+   "privacyEmail": "privacy@mylife.com",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Also accepts removal by phone (1-888-704-1900). Subject of a 2020 DOJ/FTC action; reputation-score profiles may reappear after removal.",
+   "registries": [
+    "CA"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "neighborwho",
+   "name": "NeighborWho",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.neighborwho.com",
+   "optOutUrl": "https://www.neighborwho.com/svc/optout/search/optouts",
+   "privacyEmail": "privacy@neighborwho.com",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Property/people search, BeenVerified family. Find record, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "nielsen",
+   "name": "Nielsen (Nielsen Marketing Cloud / eXelate)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.nielsen.com",
+   "optOutUrl": "https://www.nielsen.com/legal/optout-page/",
+   "privacyEmail": "privacy.department@nielsen.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Central opt-out hub links to digital-measurement opt-out and Nielsen Marketing Cloud (eXelate). For CCPA deletion email privacy.department@nielsen.com. NAI member.",
+   "registries": [
+    "CA",
+    "NAI"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "nuwber",
+   "name": "Nuwber",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://nuwber.com",
+   "optOutUrl": "https://nuwber.com/removal/link",
+   "privacyEmail": "support@nuwber.com",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://nuwber.com/search?name={first}%20{last}",
+   "notes": "Live (bot-protected), unchanged. Submit profile link, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "oracle-advertising",
+   "name": "Oracle Advertising (Datalogix/BlueKai)",
+   "category": "ad-tech",
+   "region": "global",
+   "website": "https://www.oracle.com",
+   "optOutUrl": "",
+   "privacyEmail": "privacy_ww@oracle.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Oracle shut down its advertising/consumer-data business in 2024 and decommissioned Datalogix/BlueKai/AddThis data; legacy privacy requests go through Oracle's general privacy channels.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "ownerly",
+   "name": "Ownerly",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.ownerly.com",
+   "optOutUrl": "https://www.ownerly.com/app/optout/search/",
+   "privacyEmail": "privacy@ownerly.com",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. BeenVerified family. /app redirects to /svc/optout/search/. Search record, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "panorama-firm",
+   "name": "Panorama Firm (WeNet)",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://panoramafirm.pl",
+   "optOutUrl": "https://panoramafirm.pl/inf/obowiazek-informacyjny.html",
+   "privacyEmail": "iod@wenet.pl",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Poland business directory. Art.15/17/objection. Sourced from CEIDG/REGON/KRS.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "pappers",
+   "name": "Pappers",
+   "category": "other",
+   "region": "EU",
+   "website": "https://www.pappers.fr",
+   "optOutUrl": "https://immobilier.pappers.fr/donnees-personnelles",
+   "privacyEmail": "dpo@pappers.fr",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France company/officer data. RNE data stays public under Code de commerce.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "peekyou",
+   "name": "PeekYou",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peekyou.com",
+   "optOutUrl": "https://www.peekyou.com/about/contact/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.peekyou.com/{first}_{last}",
+   "notes": "Live (bot-challenge), unchanged. Fill form with profile URL, solve CAPTCHA, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "peoplebyname",
+   "name": "PeopleByName",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peoplebyname.com",
+   "optOutUrl": "https://www.peoplebyname.com/optout",
+   "privacyEmail": "",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -940,80 +1701,249 @@
     "idRequired": false,
     "notarization": false
    },
-   "searchUrlTemplate": "https://www.192.com/atoz/people/{last}/{first}/",
-   "notes": "Removal via the C01 form (online removes within ~48h; postal/email within 28 days). Data comes from the UK open register — also opt out of the open register with your local council.",
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit opt-out request, confirm via email.",
    "registries": [],
-   "source": "seed"
+   "source": "research-2026"
   },
   {
-   "id": "acxiom-uk",
-   "name": "Acxiom UK",
-   "category": "marketing",
-   "region": "UK",
-   "website": "https://www.acxiom.co.uk",
-   "optOutUrl": "",
+   "id": "peoplefinders",
+   "name": "PeopleFinders",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peoplefinders.com",
+   "optOutUrl": "https://www.peoplefinders.com/opt-out",
    "privacyEmail": "",
-   "method": "email",
+   "method": "form",
    "friction": {
-    "captcha": false,
-    "emailVerification": false,
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.peoplefinders.com/people/{first}-{last}",
+   "notes": "Live (bot-protected), unchanged. Search record, submit form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "peoplelooker",
+   "name": "PeopleLooker",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peoplelooker.com",
+   "optOutUrl": "https://www.peoplelooker.com/app/optout/search",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
     "idRequired": false,
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "UK arm of Acxiom; submit a UK GDPR objection/erasure request via the contact details in its UK privacy policy. The US opt-out does not cover UK data.",
-   "registries": [],
+   "notes": "BeenVerified sister site; one opt-out generally covers the Lifetime Value Co. family.",
+   "registries": [
+    "CA",
+    "VT"
+   ],
    "source": "seed"
   },
   {
-   "id": "experian-uk",
-   "name": "Experian UK (Marketing Services)",
-   "category": "marketing",
-   "region": "UK",
-   "website": "https://www.experian.co.uk",
-   "optOutUrl": "",
+   "id": "peoplesearchnow",
+   "name": "PeopleSearchNow",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peoplesearchnow.com",
+   "optOutUrl": "https://www.peoplesearchnow.com/opt-out",
    "privacyEmail": "",
-   "method": "email",
+   "method": "form",
    "friction": {
-    "captcha": false,
-    "emailVerification": false,
+    "captcha": true,
+    "emailVerification": true,
     "idRequired": false,
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "UK GDPR objection covers the ConsumerView marketing database; the credit bureau file is regulated separately. Contact via the Consumer Information Portal in its UK privacy notice.",
+   "notes": "NEW. Find listing, submit form, verify via email.",
    "registries": [],
-   "source": "seed"
+   "source": "research-2026"
   },
   {
-   "id": "caci",
-   "name": "CACI Ltd",
-   "category": "marketing",
-   "region": "UK",
-   "website": "https://www.caci.co.uk",
-   "optOutUrl": "",
+   "id": "peoplesmart",
+   "name": "PeopleSmart",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peoplesmart.com",
+   "optOutUrl": "https://www.peoplesmart.com/app/optout/search/",
    "privacyEmail": "",
-   "method": "email",
+   "method": "portal",
    "friction": {
-    "captcha": false,
-    "emailVerification": false,
+    "captcha": true,
+    "emailVerification": true,
     "idRequired": false,
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "Runs the Acorn and Ocean UK consumer databases; submit a UK GDPR Article 21 objection to its data protection team via the privacy policy contacts.",
+   "notes": "NEW. BeenVerified family. /app redirects to /svc/optout/search/.",
    "registries": [],
-   "source": "seed"
+   "source": "research-2026"
   },
   {
-   "id": "gbg",
-   "name": "GBG (GB Group)",
+   "id": "peoplewhiz",
+   "name": "PeopleWhiz",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.peoplewhiz.com",
+   "optOutUrl": "https://www.peoplewhiz.com/remove-my-info",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Find record, submit remove-my-info form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "peoplewin",
+   "name": "PeopleWin",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://peoplewin.com",
+   "optOutUrl": "https://peoplewin.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit opt-out form with your profile URL, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "pipl",
+   "name": "Pipl",
    "category": "risk-mitigation",
-   "region": "UK",
-   "website": "https://www.gbgplc.com",
-   "optOutUrl": "",
+   "region": "global",
+   "website": "https://pipl.com",
+   "optOutUrl": "https://pipl.com/personal-information-removal-request",
+   "privacyEmail": "privacy@pipl.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "No longer offers public consumer search; sells identity data B2B for fraud/trust use cases.",
+   "registries": [
+    "CA",
+    "VT"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "privateeye",
+   "name": "PrivateEye",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://privateeye.com",
+   "optOutUrl": "https://privateeye.com/static/view?page=optOut",
    "privacyEmail": "",
-   "method": "email",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Intelius/Inome family. Find record, submit form, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "publicrecordsnow",
+   "name": "PublicRecordsNow",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://publicrecordsnow.com",
+   "optOutUrl": "https://publicrecordsnow.com/static/view?page=optOut",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Intelius/Inome family. Plain /optout/ redirects home; use /static/view?page=optOut.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "radaris",
+   "name": "Radaris",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://radaris.com",
+   "optOutUrl": "https://radaris.com/data_privacy_center",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://radaris.com/p/{first}/{last}/",
+   "notes": "CHANGED: old /page/how-to-remove now redirects to /data_privacy_center. Find profile + email verification.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "rocketreach",
+   "name": "RocketReach",
+   "category": "marketing",
+   "region": "global",
+   "website": "https://rocketreach.co",
+   "optOutUrl": "https://rocketreach.co/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "B2B contact broker; verification is sent to an email address associated with your profile.",
+   "registries": [
+    "CA",
+    "VT"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "safegraph",
+   "name": "SafeGraph",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.safegraph.com",
+   "optOutUrl": "https://www.safegraph.com/do-not-sell-my-info/",
+   "privacyEmail": "",
+   "method": "form",
    "friction": {
     "captcha": false,
     "emailVerification": false,
@@ -1021,9 +1951,304 @@
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "Identity-verification and location-intelligence data aggregator; UK GDPR rights requests via its privacy team.",
+   "notes": "Do Not Sell form requiring only an email address. Access requests via ccpa-privacy-policy.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "searchbug",
+   "name": "SearchBug",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.searchbug.com",
+   "optOutUrl": "https://www.searchbug.com/tools/optout.aspx",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit the opt-out form to suppress your listing.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "searchpeoplefree",
+   "name": "SearchPeopleFree",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.searchpeoplefree.com",
+   "optOutUrl": "https://www.searchpeoplefree.com/opt-out",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.searchpeoplefree.com/find/{first}-{last}",
+   "notes": "Related to other free people-search clones; opt out on each site separately.",
    "registries": [],
    "source": "seed"
+  },
+  {
+   "id": "semcasting",
+   "name": "Semcasting",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.semcasting.com",
+   "optOutUrl": "https://www.semcasting.com/privacy-choice",
+   "privacyEmail": "privacychoice@semcasting.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Privacy Choice portal to view data, opt out of sale, global Do Not Sell. Phone (888) 401-0387.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "smart-background-checks",
+   "name": "SmartBackgroundChecks",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.smartbackgroundchecks.com",
+   "optOutUrl": "https://www.smartbackgroundchecks.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Clone-family site; re-check after each data refresh.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "socialcatfish",
+   "name": "Social Catfish",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://socialcatfish.com",
+   "optOutUrl": "https://socialcatfish.com/opt-out/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit removal request form, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "societe-com",
+   "name": "Societe.com (Infopro Digital)",
+   "category": "other",
+   "region": "EU",
+   "website": "https://www.societe.com",
+   "optOutUrl": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+   "privacyEmail": "dpo@societe.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Justificatif d'identite (deleted 24h). Art.17 removes site data only; RCS/SIRENE/BODACC stays public.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "spokeo",
+   "name": "Spokeo",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.spokeo.com",
+   "optOutUrl": "https://www.spokeo.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.spokeo.com/{first}-{last}/{state}",
+   "notes": "Verified live, unchanged. Paste your profile URL + email, then confirm via verification email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "spy-dialer",
+   "name": "Spy Dialer",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.spydialer.com",
+   "optOutUrl": "https://www.spydialer.com/optout.aspx",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Reverse phone lookup; remove by phone number, name and address separately.",
+   "registries": [],
+   "source": "seed"
+  },
+  {
+   "id": "stirista",
+   "name": "Stirista",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.stirista.com",
+   "optOutUrl": "https://unsubscribe.stirista.com/",
+   "privacyEmail": "privacyinfo@stirista.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Do Not Sell My Information web form. Also phone (888) 320-6083.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "asiakastieto",
+   "name": "Suomen Asiakastieto",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.asiakastieto.fi",
+   "optOutUrl": "https://www.asiakastieto.fi/web/fi/tietosuoja-gdpr-asiakastiedossa/minun-oikeuteni-2.html",
+   "privacyEmail": "omatieto@asiakastieto.fi",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Finland. ID copy. Credit-registry data under Luottotietolaki 38 - generally not erasable.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "tapad",
+   "name": "Tapad",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.tapad.com",
+   "optOutUrl": "https://www.tapad.com/global-privacy-notice",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Do Not Sell button opens Consumer Rights Request Portal. Toll-free 855-927-0800; honors GPC.",
+   "registries": [
+    "CA",
+    "NAI",
+    "DAA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "thatsthem",
+   "name": "ThatsThem",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://thatsthem.com",
+   "optOutUrl": "https://thatsthem.com/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://thatsthem.com/name/{first}-{last}",
+   "notes": "Verified live, unchanged. Submit record URL + email, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "thomson-reuters-clear",
+   "name": "Thomson Reuters (CLEAR)",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://www.thomsonreuters.com",
+   "optOutUrl": "",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "CLEAR public-records opt-out is generally limited to at-risk individuals (law enforcement, abuse victims, ID-theft victims) with supporting documentation, via the Thomson Reuters privacy portal.",
+   "registries": [
+    "CA",
+    "VT"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "throtle",
+   "name": "Throtle",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.throtle.io",
+   "optOutUrl": "https://www.throtle.io/privacy",
+   "privacyEmail": "privacy@throtle.io",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "DSAR tool (opt-out, delete, access) plus cookie opt-out at optout.thrtle.com/optout. Phone (866) 672-5235.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
   },
   {
    "id": "tracesmart",
@@ -1046,143 +2271,26 @@
    "source": "seed"
   },
   {
-   "id": "infobel",
-   "name": "Infobel",
-   "category": "people-search",
-   "region": "EU",
-   "website": "https://www.infobel.com",
-   "optOutUrl": "",
-   "privacyEmail": "",
-   "method": "form",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Belgian aggregator of phone-directory listings worldwide; use the per-listing removal link on your result page or a GDPR request to the Brussels office.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "deutsche-post-direkt",
-   "name": "Deutsche Post Direkt",
-   "category": "marketing",
-   "region": "EU",
-   "website": "https://www.deutschepost.de",
-   "optOutUrl": "",
-   "privacyEmail": "",
-   "method": "postal",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "German address broker (Postadress/Addressfactory); object under GDPR Art. 21 in writing. Registering with the German Robinsonliste reduces direct mail generally.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "az-direct",
-   "name": "AZ Direct (Bertelsmann)",
-   "category": "marketing",
-   "region": "EU",
-   "website": "https://www.az-direct.com",
-   "optOutUrl": "",
-   "privacyEmail": "",
-   "method": "email",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "German list broker and address publisher; send a GDPR Art. 21 objection to its data protection officer via the Datenschutz contact in its privacy notice.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "dnb-europe-bisnode",
-   "name": "Dun & Bradstreet Europe (Bisnode)",
-   "category": "marketing",
-   "region": "EU",
-   "website": "https://www.dnb.com",
-   "optOutUrl": "",
-   "privacyEmail": "",
-   "method": "email",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Bisnode (Nordic/DACH consumer and credit-marketing data) was acquired by Dun & Bradstreet in 2021; GDPR requests go to the local D&B privacy contact for your country.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "canada411",
-   "name": "Canada411",
-   "category": "people-search",
-   "region": "CA",
-   "website": "https://www.canada411.ca",
-   "optOutUrl": "https://www.canada411.ca/help.html",
-   "privacyEmail": "",
-   "method": "email",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Request removal through your telephone provider, or send a copy of your phone bill by email/fax; web-only removal takes about 2 business days.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "411-ca",
-   "name": "411.ca",
-   "category": "people-search",
-   "region": "CA",
-   "website": "https://411.ca",
-   "optOutUrl": "",
-   "privacyEmail": "",
-   "method": "email",
-   "friction": {
-    "captcha": false,
-    "emailVerification": false,
-    "idRequired": false,
-    "notarization": false
-   },
-   "searchUrlTemplate": "",
-   "notes": "Canadian directory site; request delisting via its customer support/contact form under PIPEDA.",
-   "registries": [],
-   "source": "seed"
-  },
-  {
-   "id": "equifax-canada",
-   "name": "Equifax Canada",
+   "id": "transunion",
+   "name": "TransUnion",
    "category": "credit",
-   "region": "CA",
-   "website": "https://www.consumer.equifax.ca",
-   "optOutUrl": "",
+   "region": "US",
+   "website": "https://www.transunion.com",
+   "optOutUrl": "https://www.transunion.com/consumer-privacy",
    "privacyEmail": "",
-   "method": "postal",
+   "method": "portal",
    "friction": {
     "captcha": false,
-    "emailVerification": false,
-    "idRequired": true,
+    "emailVerification": true,
+    "idRequired": false,
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "PIPEDA access/correction rights; opt out of marketing/prescreen uses by phone or mail. Credit-file data itself is not deletable.",
-   "registries": [],
+   "notes": "Non-FCRA products (e.g. TLOxp) have a separate at-risk suppression process; prescreen offers via optoutprescreen.com.",
+   "registries": [
+    "CA",
+    "VT"
+   ],
    "source": "seed"
   },
   {
@@ -1206,13 +2314,75 @@
    "source": "seed"
   },
   {
-   "id": "cornerstone-group",
-   "name": "Cornerstone Group of Companies",
-   "category": "marketing",
-   "region": "CA",
-   "website": "https://www.cstonecanada.com",
-   "optOutUrl": "",
+   "id": "truepeoplesearch",
+   "name": "TruePeopleSearch",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.truepeoplesearch.com",
+   "optOutUrl": "https://www.truepeoplesearch.com/removal",
    "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.truepeoplesearch.com/results?name={first}%20{last}",
+   "notes": "One of the easiest removals (no account or email needed), but records frequently repopulate within months.",
+   "registries": [
+    "CA"
+   ],
+   "source": "seed"
+  },
+  {
+   "id": "truthfinder",
+   "name": "TruthFinder",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.truthfinder.com",
+   "optOutUrl": "https://www.truthfinder.com/opt-out/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Verified live; PeopleConnect - routes to suppression.peopleconnect.us.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "truthrecord",
+   "name": "TruthRecord",
+   "category": "background-check",
+   "region": "US",
+   "website": "https://www.truthrecord.org",
+   "optOutUrl": "https://www.truthrecord.org/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Submit opt-out form with your record, confirm via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "uc-ab",
+   "name": "UC AB (Enento)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.uc.se",
+   "optOutUrl": "https://www.uc.se/integritetspolicy/",
+   "privacyEmail": "info@uc.se",
    "method": "email",
    "friction": {
     "captcha": false,
@@ -1221,8 +2391,173 @@
     "notarization": false
    },
    "searchUrlTemplate": "",
-   "notes": "Canadian list broker and direct-marketing data firm; request suppression from its privacy officer under PIPEDA. The CMA Do Not Mail service also reduces list-based mail.",
+   "notes": "Sweden. Statutory retention ~36-60 months (Kreditupplysningslagen). DPO dpo@enento.com.",
    "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "gravy-analytics-unacast",
+   "name": "Unacast (Gravy Analytics)",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.unacast.com",
+   "optOutUrl": "https://www.unacast.com/opt-out",
+   "privacyEmail": "privacy@unacast.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Opt Out & Delete Request form (name, email, mobile advertising ID).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "us-search",
+   "name": "US Search",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.ussearch.com",
+   "optOutUrl": "https://www.ussearch.com/opt-out/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Verified live; PeopleConnect - routes to suppression.peopleconnect.us.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "usa-people-search",
+   "name": "USA-People-Search",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.usa-people-search.com",
+   "optOutUrl": "https://www.usa-people-search.com/manage/optout",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Find listing, submit manage/optout form, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "usphonebook",
+   "name": "USPhoneBook",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.usphonebook.com",
+   "optOutUrl": "https://www.usphonebook.com/opt-out",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.usphonebook.com/{first}-{last}",
+   "notes": "Live (bot-protected), unchanged. Find listing, submit form, verify via email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "v12-porch-group-media",
+   "name": "V12 (Porch Group Media)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://porchgroupmedia.com",
+   "optOutUrl": "https://porchgroupmedia.com/inbound/do-not-sell-my-personal-information/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Data rights form supports access, correction, portability, deletion; needs full name, address, email.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "veripages",
+   "name": "VeriPages",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://veripages.com",
+   "optOutUrl": "https://veripages.com/inner/removal-service",
+   "privacyEmail": "removal@veripages.com",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "NEW. Paste profile URL + name/email, solve CAPTCHA, confirm via email; or email removal@veripages.com.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "whitepages",
+   "name": "Whitepages",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.whitepages.com",
+   "optOutUrl": "https://www.whitepages.com/suppression-requests",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.whitepages.com/name/{first}-{last}/{state}",
+   "notes": "Verified live, unchanged. Verifies with an automated phone call code (not email).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "zoominfo",
+   "name": "ZoomInfo",
+   "category": "marketing",
+   "region": "global",
+   "website": "https://www.zoominfo.com",
+   "optOutUrl": "https://www.zoominfo.com/privacy-center/update/remove",
+   "privacyEmail": "privacy@zoominfo.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Verification code is emailed to the (usually work) address on your profile; if you cannot access it, email the privacy team instead.",
+   "registries": [
+    "CA",
+    "VT",
+    "TX",
+    "OR"
+   ],
    "source": "seed"
   }
  ]
