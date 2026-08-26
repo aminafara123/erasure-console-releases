@@ -1,8 +1,68 @@
 {
- "version": 2,
- "updatedAt": "2026-08-25",
- "count": 123,
+ "version": 3,
+ "updatedAt": "2026-08-26",
+ "count": 215,
  "brokers": [
+  {
+   "id": "118000",
+   "name": "118000",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.118000.fr",
+   "optOutUrl": "https://www.118000.fr/legals.html",
+   "privacyEmail": "editeur@le118000.fr",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Directory / people search (118000 SAS). Art.21/17 via the publisher or editeur@le118000.fr. Escalate to CNIL.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "118712",
+   "name": "118712",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.118712.fr",
+   "optOutUrl": "https://www.118712.fr/faq/supprimer-donnees-annuaire",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Directory / people search. Remove via the 'supprimer mes donnees' FAQ (Art.21) and/or the 'liste rouge'. Art.17. Site bot-blocked.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "11880-de",
+   "name": "11880.com",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.11880.com",
+   "optOutUrl": "https://unternehmen.11880.com/datenschutz",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.11880.com/suche/{name}",
+   "notes": "Germany. Business + people directory aggregating public registers. Art.17/21 via the 11880 datenschutz page. Bot-blocks automated fetch.",
+   "registries": [],
+   "source": "research-2026"
+  },
   {
    "id": "192-com",
    "name": "192.com",
@@ -22,6 +82,26 @@
    "notes": "Removal via the C01 form (online removes within ~48h; postal/email within 28 days). Data comes from the UK open register — also opt out of the open register with your local council.",
    "registries": [],
    "source": "seed"
+  },
+  {
+   "id": "192business",
+   "name": "192business",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://192business.com",
+   "optOutUrl": "https://www.experian.co.uk/privacy-and-your-data.html",
+   "privacyEmail": "uk.dpo@experian.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. B2B identity/business-data (i-CD Publishing); now redirects to Experian. Art.17/objection via uk.dpo@experian.com. Consumer sibling 192.com has its own C01 removal form.",
+   "registries": [],
+   "source": "research-2026"
   },
   {
    "id": "411-ca",
@@ -131,6 +211,28 @@
    "source": "seed"
   },
   {
+   "id": "alesco-data",
+   "name": "Alesco Data",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.alescodata.com",
+   "optOutUrl": "https://alescodata.com/opt-out-request/",
+   "privacyEmail": "privacy@alescodata.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (consumer marketing/mailing lists). Opt-out form; no CAPTCHA/ID. Phone (800) 701-6531.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "alliant",
    "name": "Alliant (Cooperative Data Solutions)",
    "category": "marketing",
@@ -150,6 +252,48 @@
    "registries": [
     "CA"
    ],
+   "source": "research-2026"
+  },
+  {
+   "id": "analyticsiq",
+   "name": "AnalyticsIQ",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://analytics-iq.com",
+   "optOutUrl": "https://privacyportal.onetrust.com/webform/f6a59500-f900-4652-b030-0cd51afe15a5/87ca07e4-e06c-4ad8-9aa6-ccbbaa8750c1",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (predictive marketing; Alliant-affiliated). Do Not Sell/Share via OneTrust webform. Phone (833) 533-1388.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "ancestry",
+   "name": "Ancestry",
+   "category": "people-search",
+   "region": "UK",
+   "website": "https://www.ancestry.co.uk",
+   "optOutUrl": "https://www.ancestry.co.uk/cs/legal/privacystatement",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Genealogy/people-records. Erasure/delete account in settings; contact Member Services for a data request. Record-index removal is case-by-case; genetic data in completed research cannot be withdrawn.",
+   "registries": [],
    "source": "research-2026"
   },
   {
@@ -214,6 +358,26 @@
    "registries": [
     "CA"
    ],
+   "source": "research-2026"
+  },
+  {
+   "id": "arvato-financial-solutions",
+   "name": "arvato Financial Solutions (infoscore)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://finance.arvato.com",
+   "optOutUrl": "https://finance.arvato.com/en-de/datenschutz/",
+   "privacyEmail": "datenschutz@arvato-infoscore.de",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. infoscore Consumer Data (credit/risk; acquired by Experian 2025). Art.15/17 via datenschutz@arvato-infoscore.de.",
+   "registries": [],
    "source": "research-2026"
   },
   {
@@ -299,6 +463,26 @@
    "source": "research-2026"
   },
   {
+   "id": "bayan-credit-bureau",
+   "name": "Bayan Credit Bureau",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.bayancb.com",
+   "optOutUrl": "https://www.bayancb.com/en/awareness/dispute-resolution-process/",
+   "privacyEmail": "care@bayancb.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Saudi Arabia (PDPL). SAMA-licensed credit bureau. Access/correction/objection/erasure via care@bayancb.com or the Member's Rights / Dispute Resolution process.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "bedrijfsdata-nl",
    "name": "Bedrijfsdata.nl",
    "category": "marketing",
@@ -359,6 +543,28 @@
    "source": "research-2026"
   },
   {
+   "id": "bigdbm",
+   "name": "BIGDBM",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://bigdbm.com",
+   "optOutUrl": "https://optout.bigdbm.com/",
+   "privacyEmail": "privacy@bigdbm.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (identity/lead data). Do Not Sell/Share form at optout.bigdbm.com; sensitive-info limit at optout-sensitive.bigdbm.com. Phone 1-844-693-2820.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "bik-pl",
    "name": "BIK (Biuro Informacji Kredytowej)",
    "category": "credit",
@@ -379,6 +585,68 @@
    "source": "research-2026"
   },
   {
+   "id": "bombora",
+   "name": "Bombora",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://bombora.com",
+   "optOutUrl": "https://preferences.bombora.com/optout",
+   "privacyEmail": "privacy@bombora.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (B2B intent data). DataGrail Privacy Request Center with Do-Not-Sell opt-out. privacy@bombora.com.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "boniversum",
+   "name": "Boniversum (Creditreform)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.boniversum.de",
+   "optOutUrl": "https://www.boniversum.de/",
+   "privacyEmail": "selbstauskunft@boniversum.de",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. Creditreform Boniversum consumer credit bureau (integrating into Experian). Art.15/17 via selbstauskunft@boniversum.de.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "bt-phonebook-exdirectory",
+   "name": "BT Phone Book (Ex-Directory)",
+   "category": "other",
+   "region": "UK",
+   "website": "https://www.bt.com",
+   "optOutUrl": "https://www.bt.com/help/landline/calling-features-and-security/how-do-i-sign-up-to-ex-directory-services-",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Online directory closed. Go ex-directory (removes from BT Phone Book, 118500, OSIS): call BT 0330 123 4150 'Ex-directory - No calls', or set in your BT account. Other providers: ask them. Register with TPS.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "bvdim-fr",
    "name": "Bureau van Dijk Information Management",
    "category": "other",
@@ -395,6 +663,26 @@
    },
    "searchUrlTemplate": "",
    "notes": "France distributor of business info (not the Belgian Moody's entity).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "c6-intelligence",
+   "name": "C6 Intelligence (ION Analytics KYC6)",
+   "category": "risk-mitigation",
+   "region": "UK",
+   "website": "https://ionanalytics.com/kyc6/",
+   "optOutUrl": "https://ionanalytics.com/privacy-notice/",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. AML/PEP/adverse-media screening DB (ION Analytics KYC6). No self-serve. UK GDPR DSAR via the privacy notice or post to ION Privacy Team, Dublin. Erasure limited for legitimate-interest AML data - use objection/restriction/rectification.",
    "registries": [],
    "source": "research-2026"
   },
@@ -437,6 +725,66 @@
    "notes": "Request removal through your telephone provider, or send a copy of your phone bill by email/fax; web-only removal takes about 2 business days.",
    "registries": [],
    "source": "seed"
+  },
+  {
+   "id": "canpages",
+   "name": "Canpages",
+   "category": "people-search",
+   "region": "CA",
+   "website": "https://www.canpages.ca",
+   "optOutUrl": "https://www.canpages.ca/hm/feedback.jsp",
+   "privacyEmail": "privacy@yp.ca",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Canada (PIPEDA + Quebec Law 25). Online directory (Yellow Pages Digital & Media Solutions). Listing removal via the feedback form or privacy@yp.ca.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "centrix-nz",
+   "name": "Centrix",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.centrix.co.nz",
+   "optOutUrl": "https://www.centrix.co.nz/my-credit-score/suppress-your-credit-file/",
+   "privacyEmail": "helpdesk@centrix.co.nz",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "New Zealand (Privacy Act 2020). Suppress/freeze your credit file online; corrections via mycreditreport@centrix.co.nz; access via helpdesk@centrix.co.nz.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "cerved",
+   "name": "Cerved",
+   "category": "risk-mitigation",
+   "region": "EU",
+   "website": "https://www.cerved.com",
+   "optOutUrl": "https://www.cerved.com/privacy/informativa-sul-trattamento-dei-dati-personali-dei-clienti",
+   "privacyEmail": "dpo@cerved.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Italy (Garante). Cerved Group. Art.17 erasure via dpo@cerved.com (alt dpo.cerved@iongroup.com).",
+   "registries": [],
+   "source": "research-2026"
   },
   {
    "id": "checkpeople",
@@ -503,6 +851,28 @@
    "source": "research-2026"
   },
   {
+   "id": "clearbit",
+   "name": "Clearbit",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://clearbit.com",
+   "optOutUrl": "https://preferences.clearbit.com/privacy",
+   "privacyEmail": "privacy@clearbit.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (B2B enrichment; HubSpot-owned). DataGrail CCPA center; provide name+email. Do-Not-Sell clearbit.com/ccpa-opt-out.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "clubset",
    "name": "Clubset",
    "category": "people-search",
@@ -563,6 +933,46 @@
    "source": "research-2026"
   },
   {
+   "id": "coface",
+   "name": "Coface",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.coface.com",
+   "optOutUrl": "https://www.coface.com/personal-data-protection",
+   "privacyEmail": "coface_dpo@coface.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Trade credit insurance / risk. Art.17/21 via group DPO coface_dpo@coface.com.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "company-check",
+   "name": "Company Check",
+   "category": "people-search",
+   "region": "UK",
+   "website": "https://www.companycheck.co.uk",
+   "optOutUrl": "https://www.companycheck.co.uk/privacy",
+   "privacyEmail": "dpo@companycheck.co.uk",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Company & director data aggregator. Companies House source cannot be erased at source; email dpo@companycheck.co.uk to suppress/de-index personal contact data (Art.17).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "company-info-nl",
    "name": "Company.info (FD Mediagroep)",
    "category": "risk-mitigation",
@@ -579,6 +989,26 @@
    },
    "searchUrlTemplate": "",
    "notes": "Netherlands directors/UBO data.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "ctc",
+   "name": "Consorzio Tutela Credito (CTC)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.ctconline.it",
+   "optOutUrl": "https://consumatore.ctconline.it/",
+   "privacyEmail": "ctc@pec.ctcmail.it",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Italy (Garante). CTC private credit system (SIC). Art.17 via the consumer portal or PEC ctc@pec.ctcmail.it, attach signed request + ID + tax code; 30 days.",
    "registries": [],
    "source": "research-2026"
   },
@@ -625,6 +1055,26 @@
    "source": "seed"
   },
   {
+   "id": "creditreform",
+   "name": "Creditreform",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.creditreform.de",
+   "optOutUrl": "https://www.creditreform.de/datenschutz",
+   "privacyEmail": "datenschutz@verband.creditreform.de",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. Business + consumer credit data. Art.15/17 to datenschutz@verband.creditreform.de. Debtor-registry entries deleted after 3y.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "creditsafe-se",
    "name": "Creditsafe i Sverige",
    "category": "credit",
@@ -641,6 +1091,86 @@
    },
    "searchUrlTemplate": "",
    "notes": "Sweden. Art.17 unless statutory retention applies.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "crif",
+   "name": "CRIF",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.crif.com",
+   "optOutUrl": "https://www.crif.com/privacy-policy/",
+   "privacyEmail": "dirprivacy@crif.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Italy (Garante). CRIF S.p.A. runs the EURISC credit system. Art.15/17 by email dirprivacy@crif.com or PEC crif@pec.crif.com, attach ID.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "crif-austria",
+   "name": "CRIF Austria",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.crif.at",
+   "optOutUrl": "https://www.crif.at/fuer-privatpersonen/wie-komme-ich-zu-meiner-selbstauskunft/",
+   "privacyEmail": "datenschutz.at@crif.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Austria. Credit bureau. Art.15 self-disclosure; Art.17 to auskunft@crif.com. Negative data 7y after settlement; ID copy.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "crif-buergel-de",
+   "name": "CRIF Buergel (CRIF GmbH)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.crif.de",
+   "optOutUrl": "https://selbstauskunft.crif.de/",
+   "privacyEmail": "selbstauskunft@crifbuergel.de",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. CRIF GmbH (absorbed Buergel and Deltavista). Free Art.15 self-disclosure; Art.17 by email. ~3y retention after settlement; ID copy.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "crif-switzerland",
+   "name": "CRIF Switzerland (CRIF AG)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.crif.ch",
+   "optOutUrl": "https://www.crif.ch/privatpersonen/selbstauskunft/selbstauskunft-beantragen/",
+   "privacyEmail": "info.ch@crif.ch",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Switzerland (nFADP; region EU as closest). Credit bureau. Self-disclosure via crif.ch; erasure to info.ch@crif.ch. Payment experiences corrected not deleted; negative 7y, address 10y; ID.",
    "registries": [],
    "source": "research-2026"
   },
@@ -687,6 +1217,46 @@
    "source": "seed"
   },
   {
+   "id": "das-oertliche",
+   "name": "Das Oertliche",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.dasoertliche.de",
+   "optOutUrl": "https://www.dtme.de/ihr-eintrag/ihr-privater-eintrag/",
+   "privacyEmail": "datenschutzbeauftragter@dasoertliche-marketing.de",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.dasoertliche.de/?kw={name}",
+   "notes": "Germany. Local phone/address directory. Delete an entry via dtme.de/ihr-eintrag; Art.17/21 to the DPO.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "das-telefonbuch",
+   "name": "Das Telefonbuch",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.dastelefonbuch.de",
+   "optOutUrl": "https://www.dtme.de/ihr-eintrag/ihr-privater-eintrag/",
+   "privacyEmail": "eintragsservice@dtme.de",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.dastelefonbuch.de/Suche/{name}",
+   "notes": "Germany. Phone/address directory. Delete an entry via dtme.de/ihr-eintrag; Art.17/21; must respond within one month.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "data-axle",
    "name": "Data Axle (formerly Infogroup)",
    "category": "marketing",
@@ -703,6 +1273,70 @@
    },
    "searchUrlTemplate": "",
    "notes": "Online privacy rights request form supports opt-out of sale/share, access, deletion, correction. Verifies identity by contacting you.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "datonics",
+   "name": "Datonics",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.datonics.com",
+   "optOutUrl": "https://www.datonics.com/privacy/privacy-choices",
+   "privacyEmail": "privacy@datonics.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (audience data). Privacy Choices form (email, residency, request type, optional MAID). No CAPTCHA/ID.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "deltavista-de",
+   "name": "Deltavista (now CRIF GmbH)",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.crif.de",
+   "optOutUrl": "https://selbstauskunft.crif.de/",
+   "privacyEmail": "selbstauskunft@crifbuergel.de",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. Deltavista merged into CRIF GmbH; legacy portal redirects to selbstauskunft.crif.de.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "delvepoint",
+   "name": "Delvepoint",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://delvepoint.com",
+   "optOutUrl": "https://app.delvepoint.com/Luna/personaldata/optout",
+   "privacyEmail": "optout@delvepoint.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker. Opt-out/suppression form (name/address/email; DOB optional); certify under penalty of perjury. optout@delvepoint.com.",
    "registries": [
     "CA"
    ],
@@ -727,6 +1361,70 @@
    "notes": "German address broker (Postadress/Addressfactory); object under GDPR Art. 21 in writing. Registering with the German Robinsonliste reduces direct mail generally.",
    "registries": [],
    "source": "seed"
+  },
+  {
+   "id": "dexknows",
+   "name": "DexKnows",
+   "category": "other",
+   "region": "US",
+   "website": "https://www.dexknows.com",
+   "optOutUrl": "https://privacyportal-cdn.onetrust.com/dsarwebform/dd6500c7-03cb-45b0-8bed-97ece55a892d/cfcefb69-41db-4aee-bd00-c702df72ee0f.html",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Business directory (Thryv brand). OneTrust DSAR form; Do-Not-Sell; phone 1-844-998-4798.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "digital-element",
+   "name": "Digital Element",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.digitalelement.com",
+   "optOutUrl": "https://www.digitalelement.com/privacy-policy/",
+   "privacyEmail": "privacy@digitalenvoy.net",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (IP geolocation; Digital Envoy). No form; email privacy@digitalenvoy.net.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "dnb-us",
+   "name": "Dun & Bradstreet",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.dnb.com",
+   "optOutUrl": "https://www.dnb.com/utility-pages/privacy-policy.html",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (business & consumer data). TrustArc portal for consumer rights; phone (855) 540-1971. Distinct from the D&B Europe/Bisnode entry.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
   },
   {
    "id": "dnb-europe-bisnode",
@@ -789,6 +1487,88 @@
    "source": "research-2026"
   },
   {
+   "id": "ellisphere",
+   "name": "Ellisphere",
+   "category": "risk-mitigation",
+   "region": "EU",
+   "website": "https://www.ellisphere.com",
+   "optOutUrl": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf",
+   "privacyEmail": "",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Business information / risk broker. DPO is the contact for Art.17/21 (get DPO email from the RGPD policy PDF). Site bot-blocked.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "endole",
+   "name": "Endole",
+   "category": "people-search",
+   "region": "UK",
+   "website": "https://www.endole.co.uk",
+   "optOutUrl": "https://www.endole.co.uk/help/i-want-endole-to-erase-all-personal-data-they-have-about-me-20",
+   "privacyEmail": "helpdesk@endole.co.uk",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Company & director/officer data aggregator. Companies House source data cannot be erased at source, but Endole suppresses/de-indexes profiles on request via the form or helpdesk@endole.co.uk (Art.17).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "enformion",
+   "name": "Enformion",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://enformion.com",
+   "optOutUrl": "https://www.enformion.com/opt-out/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker. Opt-out form: name+email, reCAPTCHA, emailed verification link (24h). ~3 days. Phone 877-820-8125.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "environics-analytics",
+   "name": "Environics Analytics",
+   "category": "marketing",
+   "region": "CA",
+   "website": "https://environicsanalytics.com",
+   "optOutUrl": "https://environicsanalytics.com/en-ca/privacy",
+   "privacyEmail": "privacy@environicsanalytics.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Canada (PIPEDA). Marketing-analytics firm / data broker. Access/opt-out/deletion via privacy@environicsanalytics.com; 888-339-3304.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "epsilon",
    "name": "Epsilon Data Management",
    "category": "marketing",
@@ -837,6 +1617,26 @@
    "source": "seed"
   },
   {
+   "id": "equifax-australia",
+   "name": "Equifax Australia",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.equifax.com.au",
+   "optOutUrl": "https://www.donotcontact.com.au",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Australia (Privacy Act 1988 / APPs). Opt out of marketing via the Do Not Contact Register; access/correction/credit-ban via the Resolution Centre; phone 13 8332. Credit data corrected, not erased, before retention ends.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "equifax-canada",
    "name": "Equifax Canada",
    "category": "credit",
@@ -877,6 +1677,46 @@
    "source": "research-2026"
   },
   {
+   "id": "equifax-uk",
+   "name": "Equifax UK",
+   "category": "credit",
+   "region": "UK",
+   "website": "https://www.equifax.co.uk",
+   "optOutUrl": "https://www.subjectaccess.uk.equifax.com/subjectaccess/",
+   "privacyEmail": "UKDPO@equifax.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK CRA. Statutory credit-file data generally cannot be fully erased; use SAR/rectification/restriction (marketing objection is absolute). DPO UKDPO@equifax.com; PO Box 10036, Leicester LE3 4FS. See CRAIN.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "experian-australia",
+   "name": "Experian Australia (incl. illion)",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.experian.com.au",
+   "optOutUrl": "https://www.experian.com.au/consumer/correction-process",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Australia (Privacy Act 1988). illion Australia is now part of Experian. Correction/access/21-day fraud ban at experian.com.au/consumer; phone 1300 783 684.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "experian-es",
    "name": "Experian Bureau de Credito ES",
    "category": "credit",
@@ -893,6 +1733,26 @@
    },
    "searchUrlTemplate": "",
    "notes": "Spain. Portal registration + identify. 5y credit retention.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "experian-italia",
+   "name": "Experian Italia",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.experian.it",
+   "optOutUrl": "https://www.experian.it/legale/privacy-policy",
+   "privacyEmail": "dpoitaly@experian.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Italy (Garante). Experian Italia. Art.15-22 incl. erasure via dpoitaly@experian.com; SIC has a dedicated modulo + ID.",
    "registries": [],
    "source": "research-2026"
   },
@@ -920,6 +1780,26 @@
     "OR"
    ],
    "source": "seed"
+  },
+  {
+   "id": "experian-new-zealand",
+   "name": "Experian New Zealand (formerly illion NZ)",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.experian.co.nz",
+   "optOutUrl": "https://www.experian.co.nz/contact-us",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "New Zealand (Privacy Act 2020 + Credit Reporting Privacy Code 2020). Formerly illion NZ. Access/correction/suppression via experian.co.nz/contact-us.",
+   "registries": [],
+   "source": "research-2026"
   },
   {
    "id": "experian-uk",
@@ -982,6 +1862,26 @@
    "source": "research-2026"
   },
   {
+   "id": "findmypast",
+   "name": "Findmypast",
+   "category": "people-search",
+   "region": "UK",
+   "website": "https://www.findmypast.co.uk",
+   "optOutUrl": "https://www.findmypast.co.uk/help/sections/4411074088593-privacy-policy",
+   "privacyEmail": "privacy@dcthomson.co.uk",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Genealogy/people-records (DC Thomson). UK GDPR rights via privacy@dcthomson.co.uk; account data deleted in settings; historical indexes more limited.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "findpeoplesearch",
    "name": "FindPeopleSearch",
    "category": "people-search",
@@ -999,6 +1899,28 @@
    "searchUrlTemplate": "",
    "notes": "NEW. Find listing, submit opt-out form, confirm via email.",
    "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "fluent",
+   "name": "Fluent",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.fluentco.com",
+   "optOutUrl": "https://www.fluentco.com/privacy-policy/",
+   "privacyEmail": "help@myprivacyrequest.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (lead generation). CCPA requests to help@myprivacyrequest.com; opt-out contact.tnapplications.com/unsub. 45 days.",
+   "registries": [
+    "CA"
+   ],
    "source": "research-2026"
   },
   {
@@ -1064,6 +1986,28 @@
    "source": "research-2026"
   },
   {
+   "id": "fullcontact",
+   "name": "FullContact",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.fullcontact.com",
+   "optOutUrl": "https://platform.fullcontact.com/your-privacy-choices",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (identity resolution). Privacy portal to view/control data; identify yourself to access.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "gbg",
    "name": "GBG (GB Group)",
    "category": "risk-mitigation",
@@ -1104,6 +2048,46 @@
    "source": "research-2026"
   },
   {
+   "id": "gone-away-suppression",
+   "name": "Gone Away Suppression (GAS)",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.sagacitysolutions.co.uk",
+   "optOutUrl": "https://www.sagacitysolutions.co.uk/privacy-policy",
+   "privacyEmail": "enquiries@sagacitysolutions.co.uk",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. REaD Group's gone-away suppression file (Sagacity). Add/remove via enquiries@sagacitysolutions.co.uk. Also DMA MPS.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "goyellow",
+   "name": "GoYellow",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.goyellow.de",
+   "optOutUrl": "https://www.gelbeseiten.de/",
+   "privacyEmail": "datenschutz@goyellow.de",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. GoYellow directory; consumer site redirects to gelbeseiten.de. Art.17 via datenschutz@goyellow.de.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "graydon-be",
    "name": "GraydonCreditsafe Belgium",
    "category": "credit",
@@ -1124,6 +2108,26 @@
    "source": "research-2026"
   },
   {
+   "id": "herold-at",
+   "name": "Herold",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.herold.at",
+   "optOutUrl": "https://www.herold.at/telefonbucheintrag/",
+   "privacyEmail": "datenschutz@herold.at",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.herold.at/telefonbuch/suche/{name}/",
+   "notes": "Austria. Directory / people-search. Delete an entry via herold.at/telefonbucheintrag; Art.17/21 to datenschutz@herold.at. ID copy required.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "hitta-se",
    "name": "Hitta.se (Hittapunktse)",
    "category": "people-search",
@@ -1140,6 +2144,26 @@
    },
    "searchUrlTemplate": "",
    "notes": "Sweden people-search. BankID. Utgivningsbevis: covered by press-freedom law, GDPR-erasure-exempt - 'hides' by agreement, not deletes.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "i-score-egypt",
+   "name": "i-Score (Egyptian Credit Bureau)",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.i-score.com.eg",
+   "optOutUrl": "https://www.i-score.com.eg/ar/information-for-individuals/how-can-i-get-a-copy-of-my-credit-report-and-dispute-the-information/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Egypt (PDPL Law 151/2018). CBE-licensed consumer credit bureau. Access/correction/erasure via the dispute form or in person; hotline 16262.",
    "registries": [],
    "source": "research-2026"
   },
@@ -1226,6 +2250,26 @@
    "source": "seed"
   },
   {
+   "id": "infogreffe",
+   "name": "Infogreffe",
+   "category": "other",
+   "region": "EU",
+   "website": "https://www.infogreffe.fr",
+   "optOutUrl": "https://registrebeneficiaireseffectifs.infogreffe.fr/public-page/charte-rgpd",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Official company registry (RCS/Kbis). Erasure LIMITED - legally-mandated registry data is exempt (Art.17(3)(b)); only ancillary contact data actionable. Escalate to CNIL. Site bot-blocked.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "informa-db-es",
    "name": "Informa D&B (eInforma)",
    "category": "credit",
@@ -1283,6 +2327,28 @@
    "searchUrlTemplate": "",
    "notes": "NEW. Submit opt-out form, confirm via email.",
    "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "infutor",
+   "name": "Infutor (Verisk Marketing Solutions)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.infutor.com",
+   "optOutUrl": "https://infutor.com/privacy-center/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (identity resolution; Verisk). Privacy center -> Securiti DSR portal; toll-free 1-866-207-1399.",
+   "registries": [
+    "CA"
+   ],
    "source": "research-2026"
   },
   {
@@ -1346,6 +2412,48 @@
    "source": "research-2026"
   },
   {
+   "id": "intrum-ch",
+   "name": "Intrum Switzerland",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.intrum.ch",
+   "optOutUrl": "https://www.intrum.ch/datenschutz/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Switzerland (nFADP; region EU as closest). Debt collection + credit info. DSAR form via intrum.ch/datenschutz. Deletion limited where retention required.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "irbsearch",
+   "name": "IRBsearch",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://www.irbsearch.com",
+   "optOutUrl": "https://app.irbsearch.com/Rosa/personaldata/optout",
+   "privacyEmail": "optout@irbsearch.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker. Opt-out/suppression form (name/address/email; DOB optional); certify under penalty of perjury. Harm-based suppression may need docs. optout@irbsearch.com.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "kochava",
    "name": "Kochava",
    "category": "ad-tech",
@@ -1388,6 +2496,46 @@
    "source": "research-2026"
   },
   {
+   "id": "kompass-italia",
+   "name": "Kompass Italia",
+   "category": "marketing",
+   "region": "EU",
+   "website": "https://it.kompass.com",
+   "optOutUrl": "https://it.kompass.com/l/privacy-policy",
+   "privacyEmail": "dpo@kompass.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Italy (Garante). B2B directory (legitimate interest). Object/erase via dpo@kompass.com. Site bot-blocked.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "krak-degulesider",
+   "name": "Krak / De Gule Sider",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.krak.dk",
+   "optOutUrl": "https://www.krak.dk/hjaelp/vilkaar/privatlivspolitik",
+   "privacyEmail": "dataprotectionoffice@krak.dk",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Denmark (Datatilsynet). krak.dk + degulesider.dk (Krak A/S, Eniro). Art.17 via the removal form to dataprotectionoffice@krak.dk. Cloudflare-protected.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "krd-big",
    "name": "KRD BIG (Krajowy Rejestr Dlugow)",
    "category": "credit",
@@ -1405,6 +2553,70 @@
    "searchUrlTemplate": "",
    "notes": "Poland (RODO). Art.15/17/restriction/objection. Act-of-2010 retention.",
    "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "ksv1870",
+   "name": "KSV1870",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.ksv.at",
+   "optOutUrl": "https://www.ksv.at/ksvblog/ksv1870-eintrage-loschen",
+   "privacyEmail": "ksv1870.datenschutzbeauftragter@ksv.at",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Austria. Main Austrian credit bureau (KKE register). Art.15 Eigenauskunft; Art.17 via ksv.at. Arrears deleted 5y after payment, unpaid 7y; ID required.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "lead411",
+   "name": "Lead411",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.lead411.com",
+   "optOutUrl": "https://www.lead411.com/your-privacy-choices",
+   "privacyEmail": "support@lead411.io",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (B2B sales intelligence). Your Privacy Choices webform: access/delete/correct/port/opt-out; email verification code. Also support@lead411.io.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "leadsplease",
+   "name": "LeadsPlease",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.leadsplease.com",
+   "optOutUrl": "https://www.leadsplease.com/remove-me",
+   "privacyEmail": "info@leadsplease.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (consumer mailing-list). Data-removal webform at /remove-me. No CAPTCHA/ID.",
+   "registries": [
+    "CA"
+   ],
    "source": "research-2026"
   },
   {
@@ -1433,6 +2645,28 @@
    "source": "seed"
   },
   {
+   "id": "liveintent",
+   "name": "LiveIntent",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.liveintent.com",
+   "optOutUrl": "https://privacy.liveintent.com",
+   "privacyEmail": "privacy@liveintent.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (email identity). Privacy portal: enter email for a secure login link, then access/delete/opt-out.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "liveramp",
    "name": "LiveRamp",
    "category": "ad-tech",
@@ -1458,6 +2692,26 @@
    "source": "seed"
   },
   {
+   "id": "localsearch-ch",
+   "name": "local.ch / search.ch (localsearch)",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.local.ch",
+   "optOutUrl": "https://www.local.ch/de/ihr-eintrag",
+   "privacyEmail": "dataprivacy@localsearch.ch",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://www.local.ch/de/q/{name}",
+   "notes": "Switzerland (nFADP; region EU as closest). local.ch + search.ch directories. Delete/edit an entry via localsearch.ch/de/ihr-eintrag; DSAR via OneTrust web form; dataprivacy@localsearch.ch.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "lusha",
    "name": "Lusha",
    "category": "marketing",
@@ -1480,6 +2734,26 @@
    "source": "seed"
   },
   {
+   "id": "merinfo",
+   "name": "Merinfo",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.merinfo.se",
+   "optOutUrl": "https://www.merinfo.se/ta-bort-mina-uppgifter",
+   "privacyEmail": "info@merinfo.se",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Sweden (IMY). Utgivningsbevis - GDPR Art.17 generally does NOT apply. Removal flow requires Swedish BankID; email route info@merinfo.se also referenced.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "merkle",
    "name": "Merkle (Merkury)",
    "category": "marketing",
@@ -1499,6 +2773,48 @@
    "registries": [
     "CA"
    ],
+   "source": "research-2026"
+  },
+  {
+   "id": "mobilewalla",
+   "name": "Mobilewalla",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.mobilewalla.com",
+   "optOutUrl": "https://www.mobilewalla.com/california-residents-do-not-sell-my-personal-information",
+   "privacyEmail": "CCPACompliance@mobilewalla.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (mobile location/audience). California Do Not Sell page: access/port/correct/delete/stop-sale via form or CCPACompliance@mobilewalla.com.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "mrkoll",
+   "name": "Mrkoll",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://mrkoll.se",
+   "optOutUrl": "https://mrkoll.se",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Sweden (IMY). Utgivningsbevis - GDPR Art.17 generally does NOT apply. Log in with Swedish BankID and use the hide form; address hides are temporary (~1 month) and must be redone.",
+   "registries": [],
    "source": "research-2026"
   },
   {
@@ -1707,6 +3023,28 @@
    "source": "research-2026"
   },
   {
+   "id": "peopleconnect",
+   "name": "PeopleConnect",
+   "category": "people-search",
+   "region": "US",
+   "website": "https://www.peopleconnect.us",
+   "optOutUrl": "https://suppression.peopleconnect.us/privacy-center",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker; parent of Intelius, TruthFinder, Instant Checkmate, US Search, Classmates. Suppression Center; locate record then confirm via emailed link.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "peoplefinders",
    "name": "PeopleFinders",
    "category": "people-search",
@@ -1853,6 +3191,28 @@
    "source": "seed"
   },
   {
+   "id": "precisely",
+   "name": "Precisely",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.precisely.com",
+   "optOutUrl": "https://privacyportal-eu.onetrust.com/webform/d88b298e-1f7e-420f-949c-fedc475c1e77/dfa57b4f-4a26-449a-81fc-cd3cf34c003c",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (location & consumer data; owns PlaceIQ). OneTrust DSAR webform; ~one month.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "privateeye",
    "name": "PrivateEye",
    "category": "background-check",
@@ -1893,6 +3253,26 @@
    "source": "research-2026"
   },
   {
+   "id": "qatar-credit-bureau",
+   "name": "Qatar Credit Bureau",
+   "category": "credit",
+   "region": "global",
+   "website": "https://www.cb.gov.qa",
+   "optOutUrl": "https://eservices.cb.gov.qa:543/",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Qatar (PDPPL Law 13/2016). National credit bureau (QCB). Access/correction/erasure of inaccurate credit data via the online portal, the CB app, or call centre 44222244. Portal login needs Qatar ID.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "radaris",
    "name": "Radaris",
    "category": "people-search",
@@ -1909,6 +3289,66 @@
    },
    "searchUrlTemplate": "https://radaris.com/p/{first}/{last}/",
    "notes": "CHANGED: old /page/how-to-remove now redirects to /data_privacy_center. Find profile + email verification.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "ratsit",
+   "name": "Ratsit",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.ratsit.se",
+   "optOutUrl": "https://www.ratsit.se/tabort",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Sweden (IMY). Holds utgivningsbevis (press-freedom cert) - GDPR Art.17 generally does NOT apply. Practical route: free 'ta bort mig'/hide at ratsit.se/tabort, requires Swedish BankID. Hidden profiles can auto-republish.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "read-group",
+   "name": "REaD Group (Sagacity Solutions)",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.sagacitysolutions.co.uk",
+   "optOutUrl": "https://www.sagacitysolutions.co.uk/privacy-policy",
+   "privacyEmail": "enquiries@sagacitysolutions.co.uk",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Marketing data / gone-away/mover/deceased suppression (now Sagacity). Art.17/21 via enquiries@sagacitysolutions.co.uk. Also register with DMA MPS and the Bereavement Register.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "regis24",
+   "name": "Regis24",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.regis24.de",
+   "optOutUrl": "https://selbstauskunft.regis24.com/",
+   "privacyEmail": "datenschutz@regis24.de",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. Berlin credit-reference/identity agency. Art.15 online form; Art.17 to datenschutz@regis24.de.",
    "registries": [],
    "source": "research-2026"
   },
@@ -1955,6 +3395,46 @@
    "registries": [
     "CA"
    ],
+   "source": "research-2026"
+  },
+  {
+   "id": "schufa",
+   "name": "Schufa",
+   "category": "credit",
+   "region": "EU",
+   "website": "https://www.schufa.de",
+   "optOutUrl": "https://www.schufa.de/datenkopie",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": true,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Germany. Largest German credit bureau. Free Datenkopie (Art.15) at schufa.de/datenkopie; Art.17 in writing. Statutory retention limits deletion; ID copy required.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "scotts-directories",
+   "name": "Scott's Directories (MacRAE'S)",
+   "category": "marketing",
+   "region": "CA",
+   "website": "https://www.scottsinfo.com",
+   "optOutUrl": "https://www.scottsinfo.com/privacy-policy/",
+   "privacyEmail": "privacyofficer@macraes.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Canada (PIPEDA). B2B contact-data / marketing broker (MacRAE'S; also Profile Canada). Opt-out/access/removal via privacyofficer@macraes.com; 1-844-402-2076.",
+   "registries": [],
    "source": "research-2026"
   },
   {
@@ -2020,6 +3500,28 @@
    "source": "research-2026"
   },
   {
+   "id": "skopenow",
+   "name": "Skopenow",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://www.skopenow.com",
+   "optOutUrl": "https://www.skopenow.com/privacy-policy",
+   "privacyEmail": "privacy@skopenow.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker. Delete/opt-out via privacy@skopenow.com or Your Privacy Choices; honors GPC.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "smart-background-checks",
    "name": "SmartBackgroundChecks",
    "category": "background-check",
@@ -2038,6 +3540,28 @@
    "notes": "Clone-family site; re-check after each data refresh.",
    "registries": [],
    "source": "seed"
+  },
+  {
+   "id": "smarty",
+   "name": "Smarty (SmartyStreets)",
+   "category": "ad-tech",
+   "region": "US",
+   "website": "https://www.smarty.com",
+   "optOutUrl": "https://www.smarty.com/legal/privacy-policy",
+   "privacyEmail": "legal@smarty.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (address verification). Do Not Sell/Share link; requests via legal@smarty.com or phone +1 801-877-5778.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
   },
   {
    "id": "socialcatfish",
@@ -2077,6 +3601,48 @@
    "searchUrlTemplate": "",
    "notes": "France (CNIL). Justificatif d'identite (deleted 24h). Art.17 removes site data only; RCS/SIRENE/BODACC stays public.",
    "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "solocal-pagesjaunes",
+   "name": "Solocal / PagesJaunes",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.pagesjaunes.fr",
+   "optOutUrl": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+   "privacyEmail": "dpo@solocal.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "France (CNIL). Directory / people & business search (Solocal). 'Supprimer mes coordonnees' form or DPO dpo@solocal.com. Art.17 + Art.21. Site bot-blocked.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "speedeon-data",
+   "name": "Speedeon Data",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://speedeondata.com",
+   "optOutUrl": "https://optout.speedeondata.com/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (consumer marketing). Do Not Sell/Share form at optout.speedeondata.com. Phone 866-647-9219.",
+   "registries": [
+    "CA"
+   ],
    "source": "research-2026"
   },
   {
@@ -2162,6 +3728,26 @@
    "source": "research-2026"
   },
   {
+   "id": "superpages",
+   "name": "SuperPages",
+   "category": "other",
+   "region": "US",
+   "website": "https://www.superpages.com",
+   "optOutUrl": "https://privacyportal-cdn.onetrust.com/dsarwebform/dd6500c7-03cb-45b0-8bed-97ece55a892d/cfcefb69-41db-4aee-bd00-c702df72ee0f.html",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Business directory (Thryv brand). OneTrust DSAR form; Do-Not-Sell; phone 1-844-998-4798.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "tapad",
    "name": "Tapad",
    "category": "ad-tech",
@@ -2206,6 +3792,26 @@
    "source": "research-2026"
   },
   {
+   "id": "thomson-local",
+   "name": "Thomson Local",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.thomsonlocal.com",
+   "optOutUrl": "https://www.thomsonlocal.com/privacypolicy",
+   "privacyEmail": "dpo@thomsonlocal.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. Business directory / lead-gen. Right-to-be-forgotten + object-to-marketing via dpo@thomsonlocal.com (01252 555555). Register with MPS/TPS.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "thomson-reuters-clear",
    "name": "Thomson Reuters (CLEAR)",
    "category": "risk-mitigation",
@@ -2245,6 +3851,28 @@
    },
    "searchUrlTemplate": "",
    "notes": "DSAR tool (opt-out, delete, access) plus cookie opt-out at optout.thrtle.com/optout. Phone (866) 672-5235.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "tracers",
+   "name": "Tracers",
+   "category": "risk-mitigation",
+   "region": "US",
+   "website": "https://www.tracers.com",
+   "optOutUrl": "https://www.enformion.com/opt-out/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": true,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker. Routes to the shared Enformion Privacy Portal (reCAPTCHA + emailed link). Phone 877-820-8125.",
    "registries": [
     "CA"
    ],
@@ -2312,6 +3940,26 @@
    "notes": "PIPEDA access/correction rights; marketing/prescreen opt-out by mail or phone. Credit-file data itself is not deletable.",
    "registries": [],
    "source": "seed"
+  },
+  {
+   "id": "transunion-uk",
+   "name": "TransUnion UK (Callcredit)",
+   "category": "credit",
+   "region": "UK",
+   "website": "https://www.transunion.co.uk",
+   "optOutUrl": "https://www.transunion.co.uk/legal/privacy-centre/your-data-rights",
+   "privacyEmail": "ukdpo@transunion.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK CRA (formerly Callcredit). Statutory credit data generally not fully erasable; use SAR/rectification/restriction (marketing objection absolute). DPO ukdpo@transunion.com; PO Box 647, Hull HU9 9QZ. See CRAIN.",
+   "registries": [],
+   "source": "research-2026"
   },
   {
    "id": "truepeoplesearch",
@@ -2392,6 +4040,26 @@
    },
    "searchUrlTemplate": "",
    "notes": "Sweden. Statutory retention ~36-60 months (Kreditupplysningslagen). DPO dpo@enento.com.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "ukphonebook",
+   "name": "UKPhoneBook",
+   "category": "people-search",
+   "region": "UK",
+   "website": "https://www.ukphonebook.com",
+   "optOutUrl": "https://www.ukphonebook.com/remove-me",
+   "privacyEmail": "dpo@simunix.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. People/phone directory (Simunix Ltd). Record-removal form at /remove-me or Art.17 to dpo@simunix.com; one-month response. Also go ex-directory + register TPS.",
    "registries": [],
    "source": "research-2026"
   },
@@ -2496,6 +4164,28 @@
    "source": "research-2026"
   },
   {
+   "id": "vericast",
+   "name": "Vericast (Valassis)",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.vericast.com",
+   "optOutUrl": "https://www.vericast.com/do-not-sell-or-share-my-personal-information/",
+   "privacyEmail": "privacy@vericast.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (shopper marketing; Valassis). Do Not Sell/Share page: do-not-sell, delete, limit sensitive, opt-out targeted ads. Phone 800-655-5635.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
    "id": "veripages",
    "name": "VeriPages",
    "category": "people-search",
@@ -2516,6 +4206,26 @@
    "source": "research-2026"
   },
   {
+   "id": "white-pages-australia",
+   "name": "White Pages Australia",
+   "category": "people-search",
+   "region": "global",
+   "website": "https://www.whitepages.com.au",
+   "optOutUrl": "https://help.whitepages.com.au/contact-us/",
+   "privacyEmail": "",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Australia (Privacy Act 1988). Residential/business directory (Thryv). Remove/suppress a listing via the Help/Contact form.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
    "id": "whitepages",
    "name": "Whitepages",
    "category": "people-search",
@@ -2532,6 +4242,188 @@
    },
    "searchUrlTemplate": "https://www.whitepages.com/name/{first}-{last}/{state}",
    "notes": "Verified live, unchanged. Verifies with an automated phone call code (not email).",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "wiland",
+   "name": "Wiland",
+   "category": "marketing",
+   "region": "US",
+   "website": "https://www.wiland.com",
+   "optOutUrl": "https://wiland.com/privacy-choices/",
+   "privacyEmail": "privacy@wiland.com",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": true,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Registered CA data broker (predictive marketing). Privacy Choices OneTrust forms; opt-out needs contact info, deletion needs verification. Phone 1-833-794-5263.",
+   "registries": [
+    "CA"
+   ],
+   "source": "research-2026"
+  },
+  {
+   "id": "wilmington-plc",
+   "name": "Wilmington plc",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.wilmingtonplc.com",
+   "optOutUrl": "https://www.wilmingtonplc.com/privacy-policy/",
+   "privacyEmail": "dataprotection@wilmingtonplc.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK. B2B data/intelligence group. Erasure + object-to-marketing (suppression) via dataprotection@wilmingtonplc.com. Sift Media now trades as Sift (separate request). Register with MPS.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "yasni",
+   "name": "Yasni",
+   "category": "people-search",
+   "region": "UK",
+   "website": "https://www.yasni.com",
+   "optOutUrl": "https://www.yasni.com/privacy",
+   "privacyEmail": "datenschutz@yasni.de",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "https://person.yasni.com/{first}+{last}/check+people",
+   "notes": "People-search engine (yasni GmbH). No self-serve form - email Art.17 erasure/blocking to datenschutz@yasni.de.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "yell",
+   "name": "Yell",
+   "category": "marketing",
+   "region": "UK",
+   "website": "https://www.yell.com",
+   "optOutUrl": "https://business.yell.com/legal/privacy-policy/",
+   "privacyEmail": "dpo@yell.com",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": true,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "UK (ICO). Business directory (Yell Ltd). Listing removal / Art.17 via dpo@yell.com or 0800 777 445; one-month response. Register with TPS/MPS. Must own/represent the listing.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "yellow-new-zealand",
+   "name": "Yellow New Zealand (White Pages NZ)",
+   "category": "people-search",
+   "region": "global",
+   "website": "https://www.yellow.co.nz",
+   "optOutUrl": "https://www.yellow.co.nz/help/",
+   "privacyEmail": "care@yellow.co.nz",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "New Zealand (Privacy Act 2020). NZ White Pages residential directory (Thryv). Removal/suppression via care@yellow.co.nz or 0800 803 803.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "yellow-pages-canada",
+   "name": "Yellow Pages Canada",
+   "category": "marketing",
+   "region": "CA",
+   "website": "https://www.yellowpages.ca",
+   "optOutUrl": "https://www.corporate.yp.ca/en/privacy-policy/",
+   "privacyEmail": "privacy@yp.ca",
+   "method": "email",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Canada (PIPEDA + Quebec Law 25). National directory/marketing (parent of Canpages, Canada411). Withdraw consent / access / removal via privacy@yp.ca.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "yellowbook",
+   "name": "Yellowbook",
+   "category": "other",
+   "region": "US",
+   "website": "https://www.yellowbook.com",
+   "optOutUrl": "https://hibu.com/legal/privacy-form",
+   "privacyEmail": "Privacy.OfficerUS@hibu.com",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Business directory (Hibu). Privacy Rights Request Form: Access/Delete/Correct/Opt-out; certify under penalty of perjury. Phone 1-800-700-7303.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "yellowpages",
+   "name": "YellowPages (YP)",
+   "category": "other",
+   "region": "US",
+   "website": "https://www.yellowpages.com",
+   "optOutUrl": "https://privacyportal-cdn.onetrust.com/dsarwebform/dd6500c7-03cb-45b0-8bed-97ece55a892d/cfcefb69-41db-4aee-bd00-c702df72ee0f.html",
+   "privacyEmail": "",
+   "method": "portal",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "YP.com business directory (Thryv brand). OneTrust DSAR form; phone 1-844-998-4798. yellowpagesoptout.com only stops print.",
+   "registries": [],
+   "source": "research-2026"
+  },
+  {
+   "id": "youvia-goudengids",
+   "name": "Youvia / Goudengids",
+   "category": "people-search",
+   "region": "EU",
+   "website": "https://www.youvia.nl",
+   "optOutUrl": "https://www.youvia.nl/rechten-van-betrokkenen/",
+   "privacyEmail": "privacy@youvia.nl",
+   "method": "form",
+   "friction": {
+    "captcha": false,
+    "emailVerification": false,
+    "idRequired": false,
+    "notarization": false
+   },
+   "searchUrlTemplate": "",
+   "notes": "Netherlands (AVG/AP). Youvia B.V. controls Gouden Gids / De Telefoongids. Art.17 via the rights page Zoho form or privacy@youvia.nl. Business listings: goudengids.nl removal form; private phone listings via mijnnummervermelding.nl. Cloudflare-protected.",
    "registries": [],
    "source": "research-2026"
   },
