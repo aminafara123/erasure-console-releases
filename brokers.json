@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updatedAt": "2026-08-27",
  "count": 215,
  "brokers": [
@@ -130,7 +130,7 @@
    "region": "US",
    "website": "https://www.acxiom.com",
    "optOutUrl": "https://www.acxiom.com/optout/",
-   "privacyEmail": "consumeradvo@acxiom.com",
+   "privacyEmail": "",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -613,8 +613,8 @@
    "region": "EU",
    "website": "https://www.boniversum.de",
    "optOutUrl": "https://www.boniversum.de/",
-   "privacyEmail": "selbstauskunft@boniversum.de",
-   "method": "email",
+   "privacyEmail": "",
+   "method": "form",
    "friction": {
     "captcha": false,
     "emailVerification": false,
@@ -1141,7 +1141,7 @@
    "region": "EU",
    "website": "https://www.crif.de",
    "optOutUrl": "https://selbstauskunft.crif.de/",
-   "privacyEmail": "selbstauskunft@crifbuergel.de",
+   "privacyEmail": "datenschutz.de@crif.com",
    "method": "portal",
    "friction": {
     "captcha": false,
@@ -1161,7 +1161,7 @@
    "region": "EU",
    "website": "https://www.crif.ch",
    "optOutUrl": "https://www.crif.ch/privatpersonen/selbstauskunft/selbstauskunft-beantragen/",
-   "privacyEmail": "info.ch@crif.ch",
+   "privacyEmail": "info.ch@crif.com",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -1307,7 +1307,7 @@
    "region": "EU",
    "website": "https://www.crif.de",
    "optOutUrl": "https://selbstauskunft.crif.de/",
-   "privacyEmail": "selbstauskunft@crifbuergel.de",
+   "privacyEmail": "datenschutz.de@crif.com",
    "method": "portal",
    "friction": {
     "captcha": false,
@@ -1663,7 +1663,7 @@
    "region": "EU",
    "website": "https://www.equifax.es",
    "optOutUrl": "https://www2.equifax.es/consumidores",
-   "privacyEmail": "sac@equifax.es",
+   "privacyEmail": "dpo@equifax.es",
    "method": "portal",
    "friction": {
     "captcha": false,
@@ -2074,7 +2074,7 @@
    "region": "EU",
    "website": "https://www.goyellow.de",
    "optOutUrl": "https://www.gelbeseiten.de/",
-   "privacyEmail": "datenschutz@goyellow.de",
+   "privacyEmail": "datenschutz@gsmg.de",
    "method": "email",
    "friction": {
     "captcha": false,
@@ -2094,7 +2094,7 @@
    "region": "EU",
    "website": "https://www.creditsafe.com/be/nl",
    "optOutUrl": "https://www.creditsafe.com/be/nl/meer/over-ons/gdpr.html",
-   "privacyEmail": "dpo@graydon.nl",
+   "privacyEmail": "dpo@creditsafe.com",
    "method": "email",
    "friction": {
     "captcha": false,
@@ -2438,7 +2438,7 @@
    "region": "US",
    "website": "https://www.irbsearch.com",
    "optOutUrl": "https://app.irbsearch.com/Rosa/personaldata/optout",
-   "privacyEmail": "optout@irbsearch.com",
+   "privacyEmail": "",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -2673,7 +2673,7 @@
    "region": "global",
    "website": "https://liveramp.com",
    "optOutUrl": "https://my-privacy-choices.liveramp.com/",
-   "privacyEmail": "privacy@liveramp.com",
+   "privacyEmail": "",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -2760,7 +2760,7 @@
    "region": "US",
    "website": "https://www.merkle.com",
    "optOutUrl": "https://www.merkle.com/getting-know-your-privacy-rights/control-your-data",
-   "privacyEmail": "dpous@merkleinc.com",
+   "privacyEmail": "dpo@dentsu.com",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -2969,7 +2969,7 @@
    "region": "EU",
    "website": "https://www.pappers.fr",
    "optOutUrl": "https://immobilier.pappers.fr/donnees-personnelles",
-   "privacyEmail": "dpo@pappers.fr",
+   "privacyEmail": "dataprotection@pappers.fr",
    "method": "email",
    "friction": {
     "captcha": false,
@@ -3174,7 +3174,7 @@
    "region": "global",
    "website": "https://pipl.com",
    "optOutUrl": "https://pipl.com/personal-information-removal-request",
-   "privacyEmail": "privacy@pipl.com",
+   "privacyEmail": "",
    "method": "form",
    "friction": {
     "captcha": false,
@@ -4030,8 +4030,8 @@
    "region": "EU",
    "website": "https://www.uc.se",
    "optOutUrl": "https://www.uc.se/integritetspolicy/",
-   "privacyEmail": "info@uc.se",
-   "method": "email",
+   "privacyEmail": "",
+   "method": "form",
    "friction": {
     "captcha": false,
     "emailVerification": false,
